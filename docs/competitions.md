@@ -12,8 +12,6 @@ Medal and notable finishes from competitions entered on Kaggle by [kirderf](http
 | 2025 | [Predicting Loan Payback](https://www.kaggle.com/competitions/playground-series-s5e11) | Playground | tabular | 19 | 3724 | 0.5% |
 | 2023 | [Regression with a Tabular Gemstone Price Dataset](https://www.kaggle.com/competitions/playground-series-s3e8) | Playground | tabular | 6 | 734 | 0.8% |
 | 2025 | [Binary Prediction with a Rainfall Dataset](https://www.kaggle.com/competitions/playground-series-s5e3) | Playground | climate | 37 | 4381 | 0.8% |
-| 2023 | [Regression with a Tabular Paris Housing Price Dataset](https://www.kaggle.com/competitions/playground-series-s3e6) | Playground | tabular | 8 | 703 | 1.1% |
-| 2023 | [Feature Imputation with a Heat Flux Dataset](https://www.kaggle.com/competitions/playground-series-s3e15) | Playground | tabular | 9 | 693 | 1.3% |
 | 2022 | [PetFinder.my - Pawpularity Contest](https://www.kaggle.com/competitions/petfinder-pawpularity-score) | Research | image | 54 | 3537 | 1.5% |
 | 2020 | [Google Research Football with Manchester City F.C.](https://www.kaggle.com/competitions/google-football) | Featured | RL | 18 | 1138 | 1.6% |
 | 2026 | [Predict Customer Churn](https://www.kaggle.com/competitions/playground-series-s6e3) | Playground | tabular | 69 | 4142 | 1.7% |
