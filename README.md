@@ -29,7 +29,7 @@ learning is applied to.
 
 ## Career highlights
 
-- **#20 worldwide** peak Kaggle competition ranking; ~33 top-5% and ~75 top-10% finishes
+- **#20 worldwide** peak Kaggle competition ranking; 49 top-5% and ~100 top-10% finishes across all entries
 - **First Swedish Kaggle Grandmaster** (Sept 2022); Discussions Grandmaster legacy award (115 issued)
 - **9th place overall — AutoML Grand Prix 2024**, a 6-month / 5-challenge AutoML series (32 "Points Winner" awards issued)
 - **🥈 #122/4,186 — AI Agent Security: Multi-Step Tool Attacks (2026)** hosted by OpenAI, Google & IEEE — algorithmic red-teaming of tool-using agents

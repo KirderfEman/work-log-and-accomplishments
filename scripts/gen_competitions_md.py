@@ -76,9 +76,12 @@ def main():
     A(f"- **Entries listed:** {len(comps)} (profile competition count: 271 — the remainder are "
       "community, playground and getting-started entries)")
     A(f"- **By category:** " + ", ".join(f"{k} {v}" for k, v in cat.most_common()))
+    all5 = [c for c in ranked if pct(c) <= 5]
+    all10 = [c for c in ranked if pct(c) <= 10]
     A(f"- **Entries with a recorded finish:** {len(ranked)}")
-    A(f"- **Top 5% finishes (points-awarding comps):** {len(silver)}")
-    A(f"- **Top 10% finishes (points-awarding comps):** {len(bronze)}")
+    A(f"- **Top 5% finishes (all comps):** {len(all5)} · **top 10%:** {len(all10)}")
+    A(f"- **Top 5% / top 10% in points-awarding comps** (Featured/Research/Masters): "
+      f"{len(silver)} / {len(bronze)}")
     A("- **Medals on profile:** 23 silver + 48 bronze | **Notebooks:** 3 gold, 2 silver, 12 bronze")
     A("")
     A("## Medal & notable finishes (top ~10%)")
