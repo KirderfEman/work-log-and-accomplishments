@@ -4,13 +4,6 @@ Complete record of competitions entered on Kaggle by [kirderf](https://www.kaggl
 
 ## Summary
 
-- **Entries listed:** 358 (profile competition count: 271 — the remainder are community, playground and getting-started entries)
-- **By category:** Featured 165, Research 88, Playground 68, Community 28, Getting Started 5, Analytics 4
-- **Entries with a recorded finish:** 279
-- **Top 5% finishes (all comps):** 49 · **top 10%:** 99
-- **Top 5% / top 10% in points-awarding comps** (Featured/Research/Masters): 20 / 63
-- **Medals on profile:** 23 silver + 48 bronze | **Notebooks:** 3 gold, 2 silver, 12 bronze
-
 ## Medal & notable finishes (top ~10%)
 
 | Year | Competition | Category | Domain | Rank | Teams | Top % |
