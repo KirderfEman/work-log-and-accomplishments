@@ -37,7 +37,6 @@ learning is applied to.
 - **🥈 #31/1,687 — RSNA Breast Cancer Detection 2023** — CNN → XGBoost stacking for extreme-imbalance mammography
 - **🥈 #18/1,138 — Google Research Football (2020)** · **🥈 #43/1,178 — Lux AI (2021)** · **🥈 #37/1,946 — G-Research Crypto (2022)** · **🥈 #14/707 — March Mania 2021**
 - **CogFlex** — authored an 11-task neuropsychological LLM benchmark, evaluated on 28 frontier models (Google DeepMind "Measuring AGI" hackathon)
-- **Completed Google's 5-Day Gen AI Intensive** (2025) — capstone submitted
 - **3 gold-medal notebooks**, top: 303-vote Santa 2024 fast-ensemble solver
 - Published LLM: **Swedish language adaptation of Gemma-2-2B** (Apache-2.0)
 
