@@ -1,8 +1,7 @@
 # Skills & Domain Map — kirderf
 
 Evidence-based summary of data-science and AI skills, mapped to the competition
-and challenge domains where they were applied. Sources: 358 competition entries,
-32 writeups, 78 notebooks, 128 datasets, 4 models and 3 public benchmarks on
+and challenge domains where they were applied. Sources:
 [Kaggle](https://www.kaggle.com/kirderf).
 
 ---
