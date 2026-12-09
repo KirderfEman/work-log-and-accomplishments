@@ -101,7 +101,6 @@ Depth: ★ = worked in, more stars = deeper/more medal-bearing work.
 - Public-vs-private leaderboard risk management (portfolio allocation of final submissions)
 - Inference-budget engineering (0.25 s/asset real-time constraints, 1 h multi-model CPU inference)
 - SOTA-solution archaeology: deconstructing prior winners' code/writeups to "solution-level consciousness", then extending under license constraints
-- Team play: team_leader on medal-winning teams; active since Oct 2019
 
 ### Domain coverage at a glance
 
