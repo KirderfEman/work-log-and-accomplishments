@@ -1,0 +1,5852 @@
+[
+ {
+  "title": "Tradeshift Text Classification",
+  "slug": "tradeshift-text-classification",
+  "category": "Featured",
+  "deadline": "2014-11-10",
+  "teams": 374,
+  "rank": null,
+  "org": "",
+  "metric": "Log Loss",
+  "reward": "5,000 Usd",
+  "tags": [
+   "logloss"
+  ]
+ },
+ {
+  "title": "Two Sigma Financial Modeling Challenge",
+  "slug": "two-sigma-financial-modeling",
+  "category": "Featured",
+  "deadline": "2017-03-01",
+  "teams": 2063,
+  "rank": null,
+  "org": "Two Sigma",
+  "metric": "R Value",
+  "reward": "100,000 Usd",
+  "tags": [
+   "finance",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Cdiscount’s Image Classification Challenge",
+  "slug": "cdiscount-image-classification-challenge",
+  "category": "Featured",
+  "deadline": "2017-12-14",
+  "teams": 626,
+  "rank": null,
+  "org": "Cdiscount",
+  "metric": "Categorization Accuracy",
+  "reward": "35,000 Usd",
+  "tags": [
+   "multiclass classification",
+   "categorizationaccuracy"
+  ]
+ },
+ {
+  "title": "Toxic Comment Classification Challenge",
+  "slug": "jigsaw-toxic-comment-classification-challenge",
+  "category": "Featured",
+  "deadline": "2018-03-20",
+  "teams": 4539,
+  "rank": null,
+  "org": "Jigsaw/Conversation AI",
+  "metric": "Mean Columnwise Area Under Receiver Operating Characteristic Curve",
+  "reward": "35,000 Usd",
+  "tags": [
+   "text",
+   "mcauc"
+  ]
+ },
+ {
+  "title": "Google Cloud & NCAA® ML Competition 2018-Women's",
+  "slug": "womens-machine-learning-competition-2018",
+  "category": "Featured",
+  "deadline": "2018-04-01",
+  "teams": 504,
+  "rank": null,
+  "org": "Google Cloud",
+  "metric": "Log Loss",
+  "reward": "50,000 Usd",
+  "tags": [
+   "logloss"
+  ]
+ },
+ {
+  "title": "2018 Data Science Bowl",
+  "slug": "data-science-bowl-2018",
+  "category": "Featured",
+  "deadline": "2018-04-16",
+  "teams": 3634,
+  "rank": null,
+  "org": "Booz Allen Hamilton",
+  "metric": "IntersectionOverUnionObjectSegmentation",
+  "reward": "100,000 Usd",
+  "tags": [
+   "biology",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Humpback Whale Identification Challenge",
+  "slug": "whale-categorization-playground",
+  "category": "Playground",
+  "deadline": "2018-07-09",
+  "teams": 527,
+  "rank": null,
+  "org": "Kaggle",
+  "metric": "MAP@{K}",
+  "reward": "Kudos",
+  "tags": [
+   "animals",
+   "image",
+   "map@{k}"
+  ]
+ },
+ {
+  "title": "Freesound General-Purpose Audio Tagging Challenge",
+  "slug": "freesound-audio-tagging",
+  "category": "Research",
+  "deadline": "2018-08-01",
+  "teams": 556,
+  "rank": null,
+  "org": "",
+  "metric": "MAP@{K}",
+  "reward": "Knowledge",
+  "tags": [
+   "map@{k}"
+  ]
+ },
+ {
+  "title": "Home Credit Default Risk",
+  "slug": "home-credit-default-risk",
+  "category": "Featured",
+  "deadline": "2018-08-29",
+  "teams": 7176,
+  "rank": null,
+  "org": "Home Credit Group",
+  "metric": "Area Under Receiver Operating Characteristic Curve",
+  "reward": "70,000 Usd",
+  "tags": [
+   "banking",
+   "tabular",
+   "auc"
+  ]
+ },
+ {
+  "title": "RSNA Pneumonia Detection Challenge",
+  "slug": "rsna-pneumonia-detection-challenge",
+  "category": "Featured",
+  "deadline": "2018-10-31",
+  "teams": 1499,
+  "rank": null,
+  "org": "Radiological Society of North America",
+  "metric": "RSNAObjectDetectionAP",
+  "reward": "30,000 Usd",
+  "tags": [
+   "medicine",
+   "image",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Human Protein Atlas Image Classification",
+  "slug": "human-protein-atlas-image-classification",
+  "category": "Featured",
+  "deadline": "2019-01-10",
+  "teams": 2160,
+  "rank": null,
+  "org": "Human Protein Atlas",
+  "metric": "F-Score (Macro)",
+  "reward": "37,000 Usd",
+  "tags": [
+   "classification",
+   "image",
+   "fscoremacro"
+  ]
+ },
+ {
+  "title": "Quora Insincere Questions Classification",
+  "slug": "quora-insincere-questions-classification",
+  "category": "Featured",
+  "deadline": "2019-02-13",
+  "teams": 4037,
+  "rank": null,
+  "org": "Quora",
+  "metric": "F-Score (deprecated)",
+  "reward": "25,000 Usd",
+  "tags": [
+   "text",
+   "binary classification",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Humpback Whale Identification",
+  "slug": "humpback-whale-identification",
+  "category": "Featured",
+  "deadline": "2019-02-28",
+  "teams": 2120,
+  "rank": null,
+  "org": "Kaggle",
+  "metric": "MAP@{K}",
+  "reward": "25,000 Usd",
+  "tags": [
+   "animals",
+   "image",
+   "map@{k}"
+  ]
+ },
+ {
+  "title": "Google Cloud & NCAA® ML Competition 2019-Women's",
+  "slug": "womens-machine-learning-competition-2019",
+  "category": "Featured",
+  "deadline": "2019-04-08",
+  "teams": 497,
+  "rank": null,
+  "org": "Google Cloud",
+  "metric": "Log Loss",
+  "reward": "25,000 Usd",
+  "tags": [
+   "basketball",
+   "sports",
+   "logloss"
+  ]
+ },
+ {
+  "title": "Google Cloud & NCAA® ML Competition 2019-Men's",
+  "slug": "mens-machine-learning-competition-2019",
+  "category": "Featured",
+  "deadline": "2019-04-09",
+  "teams": 862,
+  "rank": null,
+  "org": "Google Cloud",
+  "metric": "Log Loss",
+  "reward": "25,000 Usd",
+  "tags": [
+   "basketball",
+   "sports",
+   "logloss"
+  ]
+ },
+ {
+  "title": "Santander Customer Transaction Prediction",
+  "slug": "santander-customer-transaction-prediction",
+  "category": "Featured",
+  "deadline": "2019-04-10",
+  "teams": 8751,
+  "rank": null,
+  "org": "Banco Santander",
+  "metric": "Area Under Receiver Operating Characteristic Curve",
+  "reward": "65,000 Usd",
+  "tags": [
+   "banking",
+   "tabular",
+   "binary classification",
+   "auc"
+  ]
+ },
+ {
+  "title": "Google Landmark Recognition 2019",
+  "slug": "landmark-recognition-2019",
+  "category": "Research",
+  "deadline": "2019-06-03",
+  "teams": 281,
+  "rank": null,
+  "org": "Google",
+  "metric": "GoogleGlobalAP",
+  "reward": "25,000 Usd",
+  "tags": [
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Google Landmark Retrieval 2019",
+  "slug": "landmark-retrieval-2019",
+  "category": "Research",
+  "deadline": "2019-06-03",
+  "teams": 144,
+  "rank": null,
+  "org": "Google",
+  "metric": "MAP@{K}",
+  "reward": "25,000 Usd",
+  "tags": [
+   "map@{k}"
+  ]
+ },
+ {
+  "title": "Jigsaw Unintended Bias in Toxicity Classification",
+  "slug": "jigsaw-unintended-bias-in-toxicity-classification",
+  "category": "Featured",
+  "deadline": "2019-07-18",
+  "teams": 3165,
+  "rank": null,
+  "org": "Jigsaw/Conversation AI",
+  "metric": "Jigsaw Bias AUC",
+  "reward": "65,000 Usd",
+  "tags": [
+   "nlp",
+   "text",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "SIIM-ACR Pneumothorax Segmentation",
+  "slug": "siim-acr-pneumothorax-segmentation",
+  "category": "Featured",
+  "deadline": "2019-09-04",
+  "teams": 1475,
+  "rank": null,
+  "org": "Society for Imaging Informatics in Medicine (SIIM)",
+  "metric": "SIIMDice",
+  "reward": "30,000 Usd",
+  "tags": [
+   "image",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "APTOS 2019 Blindness Detection",
+  "slug": "aptos2019-blindness-detection",
+  "category": "Featured",
+  "deadline": "2019-09-07",
+  "teams": 2928,
+  "rank": null,
+  "org": "Asia Pacific Tele-Ophthalmology Society (APTOS)",
+  "metric": "QuadraticWeightedKappa",
+  "reward": "50,000 Usd",
+  "tags": [
+   "healthcare",
+   "medicine",
+   "image",
+   "multiclass classification",
+   "quadraticweightedkappa"
+  ]
+ },
+ {
+  "title": "Recursion Cellular Image Classification",
+  "slug": "recursion-cellular-image-classification",
+  "category": "Research",
+  "deadline": "2019-09-26",
+  "teams": 865,
+  "rank": null,
+  "org": "Recursion Pharmaceuticals",
+  "metric": "Categorization Accuracy",
+  "reward": "13,000 Usd",
+  "tags": [
+   "research",
+   "biology",
+   "classification",
+   "image",
+   "categorizationaccuracy"
+  ]
+ },
+ {
+  "title": "Open Images 2019 - Instance Segmentation",
+  "slug": "open-images-2019-instance-segmentation",
+  "category": "Research",
+  "deadline": "2019-10-01",
+  "teams": 193,
+  "rank": null,
+  "org": "Google AI",
+  "metric": "OpenImagesObjDetectionSegmentationAP",
+  "reward": "25,000 Usd",
+  "tags": [
+   "image",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "IEEE-CIS Fraud Detection",
+  "slug": "ieee-fraud-detection",
+  "category": "Research",
+  "deadline": "2019-10-03",
+  "teams": 6351,
+  "rank": null,
+  "org": "IEEE Computational Intelligence Society",
+  "metric": "Area Under Receiver Operating Characteristic Curve",
+  "reward": "20,000 Usd",
+  "tags": [
+   "tabular",
+   "binary classification",
+   "auc"
+  ]
+ },
+ {
+  "title": "Severstal: Steel Defect Detection",
+  "slug": "severstal-steel-defect-detection",
+  "category": "Featured",
+  "deadline": "2019-10-24",
+  "teams": 2427,
+  "rank": null,
+  "org": "Severstal",
+  "metric": "Dice",
+  "reward": "120,000 Usd",
+  "tags": [
+   "manufacturing",
+   "image",
+   "dice"
+  ]
+ },
+ {
+  "title": "Lyft 3D Object Detection for Autonomous Vehicles",
+  "slug": "3d-object-detection-for-autonomous-vehicles",
+  "category": "Featured",
+  "deadline": "2019-11-12",
+  "teams": 546,
+  "rank": 83,
+  "org": "Lyft",
+  "metric": "Lyft3DObjectDetectionAP",
+  "reward": "25,000 Usd",
+  "tags": [
+   "image",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "RSNA Intracranial Hemorrhage Detection",
+  "slug": "rsna-intracranial-hemorrhage-detection",
+  "category": "Featured",
+  "deadline": "2019-11-13",
+  "teams": 1345,
+  "rank": 204,
+  "org": "Radiological Society of North America",
+  "metric": "Weighted Mean Columnwise Log Loss",
+  "reward": "25,000 Usd",
+  "tags": [
+   "image",
+   "weightedmeancolumnwiselogloss"
+  ]
+ },
+ {
+  "title": "Understanding Clouds from Satellite Images",
+  "slug": "understanding_cloud_organization",
+  "category": "Research",
+  "deadline": "2019-11-18",
+  "teams": 1531,
+  "rank": 367,
+  "org": "Max Planck Institute for Meteorology",
+  "metric": "Dice",
+  "reward": "10,000 Usd",
+  "tags": [
+   "atmospheric science",
+   "image",
+   "dice"
+  ]
+ },
+ {
+  "title": "Categorical Feature Encoding Challenge",
+  "slug": "cat-in-the-dat",
+  "category": "Playground",
+  "deadline": "2019-12-09",
+  "teams": 1338,
+  "rank": 27,
+  "org": "Kaggle",
+  "metric": "Area Under Receiver Operating Characteristic Curve",
+  "reward": "Swag",
+  "tags": [
+   "tabular",
+   "binary classification",
+   "auc"
+  ]
+ },
+ {
+  "title": "ASHRAE - Great Energy Predictor III",
+  "slug": "ashrae-energy-prediction",
+  "category": "Featured",
+  "deadline": "2019-12-19",
+  "teams": 3614,
+  "rank": 534,
+  "org": "ASHRAE",
+  "metric": "Root Mean Squared Logarithmic Error",
+  "reward": "25,000 Usd",
+  "tags": [
+   "energy",
+   "tabular",
+   "rmsle"
+  ]
+ },
+ {
+  "title": "NFL Big Data Bowl",
+  "slug": "nfl-big-data-bowl-2020",
+  "category": "Featured",
+  "deadline": "2020-01-06",
+  "teams": 2038,
+  "rank": 313,
+  "org": "The National Football League",
+  "metric": "Continuous Rank Probability Score",
+  "reward": "75,000 Usd",
+  "tags": [
+   "football",
+   "sports",
+   "crps"
+  ]
+ },
+ {
+  "title": "Santa's Workshop Tour 2019",
+  "slug": "santa-workshop-tour-2019",
+  "category": "Featured",
+  "deadline": "2020-01-15",
+  "teams": 1618,
+  "rank": 177,
+  "org": "Kaggle",
+  "metric": "Santa's Workshop Scheduling 2019",
+  "reward": "25,000 Usd",
+  "tags": [
+   "optimization",
+   "holidays and cultural events",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Peking University/Baidu - Autonomous Driving",
+  "slug": "pku-autonomous-driving",
+  "category": "Featured",
+  "deadline": "2020-01-21",
+  "teams": 864,
+  "rank": 110,
+  "org": "Peking University",
+  "metric": "PKUAutoDrivingAP",
+  "reward": "25,000 Usd",
+  "tags": [
+   "computer vision",
+   "image",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "2019 Data Science Bowl",
+  "slug": "data-science-bowl-2019",
+  "category": "Featured",
+  "deadline": "2020-01-22",
+  "teams": 3493,
+  "rank": 1452,
+  "org": "Booz Allen Hamilton",
+  "metric": "QuadraticWeightedKappa",
+  "reward": "160,000 Usd",
+  "tags": [
+   "video games",
+   "people",
+   "education",
+   "quadraticweightedkappa"
+  ]
+ },
+ {
+  "title": "TensorFlow 2.0 Question Answering",
+  "slug": "tensorflow2-question-answering",
+  "category": "Featured",
+  "deadline": "2020-01-22",
+  "teams": 1233,
+  "rank": 159,
+  "org": "TensorFlow",
+  "metric": "NQMicroF1",
+  "reward": "50,000 Usd",
+  "tags": [
+   "text mining",
+   "text",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Google QUEST Q&A Labeling",
+  "slug": "google-quest-challenge",
+  "category": "Featured",
+  "deadline": "2020-02-10",
+  "teams": 1571,
+  "rank": 182,
+  "org": "Google",
+  "metric": "Mean Columnwise Spearman's r (rank correlation  coefficient)",
+  "reward": "25,000 Usd",
+  "tags": [
+   "nlp",
+   "text",
+   "mcspearmanr"
+  ]
+ },
+ {
+  "title": "Bengali.AI Handwritten Grapheme Classification",
+  "slug": "bengaliai-cv19",
+  "category": "Research",
+  "deadline": "2020-03-16",
+  "teams": 2059,
+  "rank": 1412,
+  "org": "Bengali.AI",
+  "metric": "Weighted Categorization Accuracy",
+  "reward": "10,000 Usd",
+  "tags": [
+   "image",
+   "multiclass classification",
+   "weightedcategorizationaccuracy"
+  ]
+ },
+ {
+  "title": "COVID19 Global Forecasting (Week 2)",
+  "slug": "covid19-global-forecasting-week-2",
+  "category": "Research",
+  "deadline": "2020-04-06",
+  "teams": 215,
+  "rank": null,
+  "org": "Kaggle",
+  "metric": "Mean Columnwise Root Mean Squared Logarithmic Error",
+  "reward": "Knowledge",
+  "tags": [
+   "tabular",
+   "covid19",
+   "mcrmsle"
+  ]
+ },
+ {
+  "title": "COVID19 Global Forecasting (Week 3)",
+  "slug": "covid19-global-forecasting-week-3",
+  "category": "Research",
+  "deadline": "2020-04-08",
+  "teams": 452,
+  "rank": 64,
+  "org": "Kaggle",
+  "metric": "Mean Columnwise Root Mean Squared Logarithmic Error",
+  "reward": "Knowledge",
+  "tags": [
+   "tabular",
+   "covid19",
+   "mcrmsle"
+  ]
+ },
+ {
+  "title": "COVID19 Global Forecasting (Week 4)",
+  "slug": "covid19-global-forecasting-week-4",
+  "category": "Research",
+  "deadline": "2020-04-15",
+  "teams": 472,
+  "rank": 48,
+  "org": "Kaggle",
+  "metric": "Mean Columnwise Root Mean Squared Logarithmic Error",
+  "reward": "Knowledge",
+  "tags": [
+   "tabular",
+   "covid19",
+   "mcrmsle"
+  ]
+ },
+ {
+  "title": "Deepfake Detection Challenge",
+  "slug": "deepfake-detection-challenge",
+  "category": "Featured",
+  "deadline": "2020-04-23",
+  "teams": 2265,
+  "rank": 587,
+  "org": "Deepfake Detection Challenge",
+  "metric": "Log Loss",
+  "reward": "1,000,000 Usd",
+  "tags": [
+   "video",
+   "logloss"
+  ]
+ },
+ {
+  "title": "COVID19 Global Forecasting (Week 5)",
+  "slug": "covid19-global-forecasting-week-5",
+  "category": "Research",
+  "deadline": "2020-05-11",
+  "teams": 173,
+  "rank": 7,
+  "org": "Kaggle",
+  "metric": "Weighted Pinball Loss",
+  "reward": "Kudos",
+  "tags": [
+   "tabular",
+   "covid19",
+   "weightedpinballloss"
+  ]
+ },
+ {
+  "title": "Flower Classification with TPUs",
+  "slug": "flower-classification-with-tpus",
+  "category": "Playground",
+  "deadline": "2020-05-11",
+  "teams": 848,
+  "rank": 440,
+  "org": "Google Cloud TPU",
+  "metric": "F-Score (Macro)",
+  "reward": "Prizes",
+  "tags": [
+   "plants",
+   "image",
+   "tpu",
+   "fscoremacro"
+  ]
+ },
+ {
+  "title": "University of Liverpool - Ion Switching",
+  "slug": "liverpool-ion-switching",
+  "category": "Research",
+  "deadline": "2020-05-25",
+  "teams": 2618,
+  "rank": 617,
+  "org": "University of Liverpool",
+  "metric": "F-Score (Macro)",
+  "reward": "25,000 Usd",
+  "tags": [
+   "biology",
+   "fscoremacro"
+  ]
+ },
+ {
+  "title": "iMaterialist (Fashion) 2020 at FGVC7",
+  "slug": "imaterialist-fashion-2020-fgvc7",
+  "category": "Research",
+  "deadline": "2020-05-26",
+  "teams": 56,
+  "rank": null,
+  "org": "Fine-Grained Visual Categorization 7",
+  "metric": "IntersectionOverUnionObjectSegmentationWithF1",
+  "reward": "Knowledge",
+  "tags": [
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Abstraction and Reasoning Challenge",
+  "slug": "abstraction-and-reasoning-challenge",
+  "category": "Research",
+  "deadline": "2020-05-27",
+  "teams": 913,
+  "rank": 174,
+  "org": "Abstraction and Reasoning Corpus",
+  "metric": "MeanBestErrorAtK",
+  "reward": "20,000 Usd",
+  "tags": [
+   "artificial intelligence",
+   "meanbesterroratk"
+  ]
+ },
+ {
+  "title": "Tweet Sentiment Extraction",
+  "slug": "tweet-sentiment-extraction",
+  "category": "Featured",
+  "deadline": "2020-06-16",
+  "teams": 2225,
+  "rank": 141,
+  "org": "Kaggle",
+  "metric": "Jaccard",
+  "reward": "15,000 Usd",
+  "tags": [
+   "internet",
+   "text",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Jigsaw Multilingual Toxic Comment Classification",
+  "slug": "jigsaw-multilingual-toxic-comment-classification",
+  "category": "Featured",
+  "deadline": "2020-06-22",
+  "teams": 1621,
+  "rank": null,
+  "org": "Jigsaw/Conversation AI",
+  "metric": "Area Under Receiver Operating Characteristic Curve",
+  "reward": "50,000 Usd",
+  "tags": [
+   "languages",
+   "text",
+   "tpu",
+   "auc"
+  ]
+ },
+ {
+  "title": "TReNDS Neuroimaging",
+  "slug": "trends-assessment-prediction",
+  "category": "Research",
+  "deadline": "2020-06-29",
+  "teams": 1047,
+  "rank": 109,
+  "org": "GSU/TReNDS",
+  "metric": "Weighted Mean Absolute Error",
+  "reward": "25,000 Usd",
+  "tags": [
+   "neuroscience",
+   "computer vision",
+   "wmae"
+  ]
+ },
+ {
+  "title": "M5 Forecasting - Accuracy",
+  "slug": "m5-forecasting-accuracy",
+  "category": "Featured",
+  "deadline": "2020-06-30",
+  "teams": 5558,
+  "rank": 399,
+  "org": "University of Nicosia",
+  "metric": "M5 Weighted (Rowwise) Root Mean Squared Scaled Error",
+  "reward": "50,000 Usd",
+  "tags": [
+   "time series analysis",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "ALASKA2 Image Steganalysis",
+  "slug": "alaska2-image-steganalysis",
+  "category": "Research",
+  "deadline": "2020-07-20",
+  "teams": 1095,
+  "rank": 197,
+  "org": "Troyes University of Technology",
+  "metric": "Weighted Area Under Receiver Operating Characteristic Curve",
+  "reward": "25,000 Usd",
+  "tags": [
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Prostate cANcer graDe Assessment (PANDA) Challenge",
+  "slug": "prostate-cancer-grade-assessment",
+  "category": "Featured",
+  "deadline": "2020-07-22",
+  "teams": 1010,
+  "rank": 108,
+  "org": "PANDA Challenge",
+  "metric": "QuadraticWeightedKappa",
+  "reward": "25,000 Usd",
+  "tags": [
+   "medicine",
+   "image",
+   "quadraticweightedkappa"
+  ]
+ },
+ {
+  "title": "SIIM-ISIC Melanoma Classification",
+  "slug": "siim-isic-melanoma-classification",
+  "category": "Featured",
+  "deadline": "2020-08-17",
+  "teams": 3308,
+  "rank": 634,
+  "org": "SIIM & ISIC",
+  "metric": "Mean Columnwise Area Under Receiver Operating Characteristic Curve",
+  "reward": "30,000 Usd",
+  "tags": [
+   "image",
+   "mcauc"
+  ]
+ },
+ {
+  "title": "Google Landmark Retrieval 2020",
+  "slug": "landmark-retrieval-2020",
+  "category": "Research",
+  "deadline": "2020-08-17",
+  "teams": 541,
+  "rank": 104,
+  "org": "Google",
+  "metric": "PostProcessorKernelDesc",
+  "reward": "25,000 Usd",
+  "tags": [
+   "computer vision",
+   "image",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Global Wheat Detection",
+  "slug": "global-wheat-detection",
+  "category": "Research",
+  "deadline": "2020-08-19",
+  "teams": 2245,
+  "rank": 205,
+  "org": "University of Saskatchewan",
+  "metric": "RSNAObjectDetectionAP",
+  "reward": "15,000 Usd",
+  "tags": [
+   "plants",
+   "image",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Cornell Birdcall Identification",
+  "slug": "birdsong-recognition",
+  "category": "Research",
+  "deadline": "2020-09-15",
+  "teams": 1390,
+  "rank": 102,
+  "org": "Cornell Lab of Ornithology",
+  "metric": "F-Score Beta (Micro)",
+  "reward": "25,000 Usd",
+  "tags": [
+   "audio",
+   "fscorebetamicro"
+  ]
+ },
+ {
+  "title": "Halite by Two Sigma",
+  "slug": "halite",
+  "category": "Featured",
+  "deadline": "2020-09-22",
+  "teams": 1139,
+  "rank": null,
+  "org": "Kaggle",
+  "metric": "Halite",
+  "reward": "Swag",
+  "tags": [
+   "video games",
+   "simulations",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Google Landmark Recognition 2020",
+  "slug": "landmark-recognition-2020",
+  "category": "Research",
+  "deadline": "2020-09-29",
+  "teams": 736,
+  "rank": 31,
+  "org": "Google",
+  "metric": "GoogleGlobalAP",
+  "reward": "25,000 Usd",
+  "tags": [
+   "computer vision",
+   "image",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "OSIC Pulmonary Fibrosis Progression",
+  "slug": "osic-pulmonary-fibrosis-progression",
+  "category": "Featured",
+  "deadline": "2020-10-06",
+  "teams": 2097,
+  "rank": 572,
+  "org": "Open Source Imaging Consortium (OSIC)",
+  "metric": "Laplace Log Likelihood",
+  "reward": "55,000 Usd",
+  "tags": [
+   "healthcare",
+   "image",
+   "laplaceloglikelihood"
+  ]
+ },
+ {
+  "title": "OpenVaccine: COVID-19 mRNA Vaccine Degradation Prediction",
+  "slug": "stanford-covid-vaccine",
+  "category": "Research",
+  "deadline": "2020-10-06",
+  "teams": 1636,
+  "rank": 237,
+  "org": "Stanford University",
+  "metric": "Mean Weighted Columnwise Root Mean Squared Error",
+  "reward": "25,000 Usd",
+  "tags": [
+   "public health",
+   "biology",
+   "biotechnology",
+   "covid19",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "RSNA STR Pulmonary Embolism Detection",
+  "slug": "rsna-str-pulmonary-embolism-detection",
+  "category": "Featured",
+  "deadline": "2020-10-26",
+  "teams": 784,
+  "rank": 59,
+  "org": "Radiological Society of North America",
+  "metric": "Weighted Mean Columnwise Log Loss",
+  "reward": "30,000 Usd",
+  "tags": [
+   "health",
+   "image",
+   "weightedmeancolumnwiselogloss"
+  ]
+ },
+ {
+  "title": "Lyft Motion Prediction for Autonomous Vehicles",
+  "slug": "lyft-motion-prediction-autonomous-vehicles",
+  "category": "Featured",
+  "deadline": "2020-11-25",
+  "teams": 935,
+  "rank": 107,
+  "org": "Lyft",
+  "metric": "PostProcessorKernel",
+  "reward": "30,000 Usd",
+  "tags": [
+   "transportation",
+   "automobiles and vehicles",
+   "tabular",
+   "image",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Mechanisms of Action (MoA) Prediction",
+  "slug": "lish-moa",
+  "category": "Research",
+  "deadline": "2020-11-30",
+  "teams": 4373,
+  "rank": 243,
+  "org": "Laboratory for Innovation Science at Harvard",
+  "metric": "Mean Columnwise Log Loss",
+  "reward": "30,000 Usd",
+  "tags": [
+   "genetics",
+   "biology",
+   "tabular",
+   "drugs and medications",
+   "meancolumnwiselogloss"
+  ]
+ },
+ {
+  "title": "Google Research Football with Manchester City F.C.",
+  "slug": "google-football",
+  "category": "Featured",
+  "deadline": "2020-12-11",
+  "teams": 1138,
+  "rank": 18,
+  "org": "Google AI",
+  "metric": "Football",
+  "reward": "6,000 Usd",
+  "tags": [
+   "reinforcement learning",
+   "simulations",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "NFL 1st and Future - Impact Detection",
+  "slug": "nfl-impact-detection",
+  "category": "Featured",
+  "deadline": "2021-01-04",
+  "teams": 459,
+  "rank": 52,
+  "org": "The National Football League",
+  "metric": "PostProcessorKernelDesc",
+  "reward": "75,000 Usd",
+  "tags": [
+   "football",
+   "sports",
+   "computer vision",
+   "video",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Riiid Answer Correctness Prediction",
+  "slug": "riiid-test-answer-prediction",
+  "category": "Featured",
+  "deadline": "2021-01-07",
+  "teams": 3406,
+  "rank": 348,
+  "org": "Riiid AIEd Challenge",
+  "metric": "Area Under Receiver Operating Characteristic Curve",
+  "reward": "100,000 Usd",
+  "tags": [
+   "education",
+   "tabular",
+   "auc"
+  ]
+ },
+ {
+  "title": "Tabular Playground Series - Jan 2021",
+  "slug": "tabular-playground-series-jan-2021",
+  "category": "Playground",
+  "deadline": "2021-01-31",
+  "teams": 1728,
+  "rank": null,
+  "org": "Kaggle",
+  "metric": "Root Mean Squared Error",
+  "reward": "Swag",
+  "tags": [
+   "tabular",
+   "regression",
+   "rmse"
+  ]
+ },
+ {
+  "title": "Rainforest Connection Species Audio Detection",
+  "slug": "rfcx-species-audio-detection",
+  "category": "Research",
+  "deadline": "2021-02-17",
+  "teams": 1143,
+  "rank": 103,
+  "org": "Rainforest Connection",
+  "metric": "Weighted Label Ranking Average Precision",
+  "reward": "15,000 Usd",
+  "tags": [
+   "animals",
+   "audio",
+   "tensorflow",
+   "weightedlabelrankingaverageprecision"
+  ]
+ },
+ {
+  "title": "Cassava Leaf Disease Classification",
+  "slug": "cassava-leaf-disease-classification",
+  "category": "Research",
+  "deadline": "2021-02-18",
+  "teams": 3900,
+  "rank": 78,
+  "org": "Makerere University AI Lab",
+  "metric": "Categorization Accuracy",
+  "reward": "18,000 Usd",
+  "tags": [
+   "plants",
+   "image",
+   "multiclass classification",
+   "categorizationaccuracy"
+  ]
+ },
+ {
+  "title": "Rock, Paper, Scissors",
+  "slug": "rock-paper-scissors",
+  "category": "Playground",
+  "deadline": "2021-02-22",
+  "teams": 1662,
+  "rank": 71,
+  "org": "Kaggle",
+  "metric": "Rock, Paper, Scissors",
+  "reward": "Prizes",
+  "tags": [
+   "simulations",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Santa 2020 - The Candy Cane Contest",
+  "slug": "santa-2020",
+  "category": "Featured",
+  "deadline": "2021-02-22",
+  "teams": 792,
+  "rank": 67,
+  "org": "Kaggle",
+  "metric": "Santa 2020 Beta",
+  "reward": "Prizes",
+  "tags": [
+   "optimization",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Tabular Playground Series - Feb 2021",
+  "slug": "tabular-playground-series-feb-2021",
+  "category": "Playground",
+  "deadline": "2021-02-28",
+  "teams": 1433,
+  "rank": null,
+  "org": "Kaggle",
+  "metric": "Root Mean Squared Error",
+  "reward": "Swag",
+  "tags": [
+   "tabular",
+   "regression",
+   "rmse"
+  ]
+ },
+ {
+  "title": "RANZCR CLiP - Catheter and Line Position Challenge",
+  "slug": "ranzcr-clip-catheter-line-classification",
+  "category": "Featured",
+  "deadline": "2021-03-16",
+  "teams": 1547,
+  "rank": 183,
+  "org": "Royal Australian & NZ College of Radiologists",
+  "metric": "Mean Columnwise Area Under Receiver Operating Characteristic Curve",
+  "reward": "50,000 Usd",
+  "tags": [
+   "image",
+   "multilabel classification",
+   "mcauc"
+  ]
+ },
+ {
+  "title": "VinBigData Chest X-ray Abnormalities Detection",
+  "slug": "vinbigdata-chest-xray-abnormalities-detection",
+  "category": "Featured",
+  "deadline": "2021-03-30",
+  "teams": 1275,
+  "rank": 70,
+  "org": "Vingroup Big Data Institute",
+  "metric": "OpenImagesObjectDetectionAP",
+  "reward": "50,000 Usd",
+  "tags": [
+   "healthcare",
+   "image",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Tabular Playground Series - Mar 2021",
+  "slug": "tabular-playground-series-mar-2021",
+  "category": "Playground",
+  "deadline": "2021-03-31",
+  "teams": 1495,
+  "rank": null,
+  "org": "Kaggle",
+  "metric": "Area Under Receiver Operating Characteristic Curve",
+  "reward": "Swag",
+  "tags": [
+   "logistic regression",
+   "tabular",
+   "binary classification",
+   "auc"
+  ]
+ },
+ {
+  "title": "March Machine Learning Mania 2021 - NCAAW",
+  "slug": "ncaaw-march-mania-2021",
+  "category": "Playground",
+  "deadline": "2021-04-05",
+  "teams": 451,
+  "rank": 70,
+  "org": "Kaggle",
+  "metric": "Log Loss",
+  "reward": "Prizes",
+  "tags": [
+   "basketball",
+   "sports",
+   "logloss"
+  ]
+ },
+ {
+  "title": "March Machine Learning Mania 2021 - NCAAM",
+  "slug": "ncaam-march-mania-2021",
+  "category": "Playground",
+  "deadline": "2021-04-06",
+  "teams": 707,
+  "rank": 14,
+  "org": "Kaggle",
+  "metric": "Log Loss",
+  "reward": "Prizes",
+  "tags": [
+   "basketball",
+   "sports",
+   "logloss"
+  ]
+ },
+ {
+  "title": "HuBMAP - Hacking the Kidney",
+  "slug": "hubmap-kidney-segmentation",
+  "category": "Research",
+  "deadline": "2021-05-10",
+  "teams": 1200,
+  "rank": 212,
+  "org": "InnovationDigi",
+  "metric": "Dice",
+  "reward": "60,000 Usd",
+  "tags": [
+   "biology",
+   "health",
+   "image",
+   "dice"
+  ]
+ },
+ {
+  "title": "Shopee - Price Match Guarantee",
+  "slug": "shopee-product-matching",
+  "category": "Featured",
+  "deadline": "2021-05-10",
+  "teams": 2426,
+  "rank": 70,
+  "org": "Shopee",
+  "metric": "F-Score (Micro)",
+  "reward": "30,000 Usd",
+  "tags": [
+   "image",
+   "text",
+   "retail and shopping",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Human Protein Atlas - Single Cell Classification",
+  "slug": "hpa-single-cell-image-classification",
+  "category": "Featured",
+  "deadline": "2021-05-11",
+  "teams": 757,
+  "rank": 81,
+  "org": "Human Protein Atlas",
+  "metric": "OpenImagesObjDetectionSegmentationAP",
+  "reward": "25,000 Usd",
+  "tags": [
+   "image",
+   "multiclass classification",
+   "multilabel classification",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "BirdCLEF 2021 - Birdcall Identification",
+  "slug": "birdclef-2021",
+  "category": "Research",
+  "deadline": "2021-06-01",
+  "teams": 816,
+  "rank": 52,
+  "org": "Cornell Lab of Ornithology",
+  "metric": "F-Score Beta (Micro)",
+  "reward": "5,000 Usd",
+  "tags": [
+   "environment",
+   "audio",
+   "fscorebetamicro"
+  ]
+ },
+ {
+  "title": "Bristol-Myers Squibb – Molecular Translation",
+  "slug": "bms-molecular-translation",
+  "category": "Featured",
+  "deadline": "2021-06-03",
+  "teams": 874,
+  "rank": 164,
+  "org": "Bristol-Myers Squibb",
+  "metric": "Levenshtein Mean",
+  "reward": "50,000 Usd",
+  "tags": [
+   "chemistry",
+   "image",
+   "levenshteinmean"
+  ]
+ },
+ {
+  "title": "Coleridge Initiative - Show US the Data",
+  "slug": "coleridgeinitiative-show-us-the-data",
+  "category": "Featured",
+  "deadline": "2021-06-22",
+  "teams": 1610,
+  "rank": 151,
+  "org": "Coleridge Initiative",
+  "metric": "JaccardFbeta",
+  "reward": "90,000 Usd",
+  "tags": [
+   "research",
+   "text",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "CommonLit Readability Prize",
+  "slug": "commonlitreadabilityprize",
+  "category": "Featured",
+  "deadline": "2021-08-02",
+  "teams": 3633,
+  "rank": 260,
+  "org": "CommonLit",
+  "metric": "Root Mean Squared Error",
+  "reward": "60,000 Usd",
+  "tags": [
+   "text",
+   "regression",
+   "rmse"
+  ]
+ },
+ {
+  "title": "Google Smartphone Decimeter Challenge",
+  "slug": "google-smartphone-decimeter-challenge",
+  "category": "Research",
+  "deadline": "2021-08-04",
+  "teams": 810,
+  "rank": 160,
+  "org": "Google",
+  "metric": "SmartphoneDecimeter",
+  "reward": "10,000 Usd",
+  "tags": [
+   "research",
+   "mobile and wireless",
+   "signal processing",
+   "geospatial analysis",
+   "tabular",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "SIIM-FISABIO-RSNA COVID-19 Detection",
+  "slug": "siim-covid19-detection",
+  "category": "Featured",
+  "deadline": "2021-08-09",
+  "teams": 1305,
+  "rank": 151,
+  "org": "Society for Imaging Informatics in Medicine (SIIM)",
+  "metric": "OpenImagesObjectDetectionAP",
+  "reward": "100,000 Usd",
+  "tags": [
+   "image",
+   "multilabel classification",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Hungry Geese",
+  "slug": "hungry-geese",
+  "category": "Playground",
+  "deadline": "2021-08-09",
+  "teams": 879,
+  "rank": 58,
+  "org": "Kaggle",
+  "metric": "Hungry Geese",
+  "reward": "Prizes",
+  "tags": [
+   "simulations",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "SETI Breakthrough Listen - E.T. Signal Search",
+  "slug": "seti-breakthrough-listen",
+  "category": "Research",
+  "deadline": "2021-08-18",
+  "teams": 768,
+  "rank": 78,
+  "org": "Berkeley SETI Research Center",
+  "metric": "Area Under Receiver Operating Characteristic Curve",
+  "reward": "15,000 Usd",
+  "tags": [
+   "astronomy",
+   "science and technology",
+   "signal processing",
+   "auc"
+  ]
+ },
+ {
+  "title": "Jane Street Market Prediction",
+  "slug": "jane-street-market-prediction",
+  "category": "Featured",
+  "deadline": "2021-08-23",
+  "teams": 4245,
+  "rank": 1044,
+  "org": "Jane Street Group",
+  "metric": "Jane Street Trading",
+  "reward": "100,000 Usd",
+  "tags": [
+   "finance",
+   "tabular",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "MLB Player Digital Engagement Forecasting",
+  "slug": "mlb-player-digital-engagement-forecasting",
+  "category": "Featured",
+  "deadline": "2021-09-09",
+  "teams": 852,
+  "rank": 107,
+  "org": "Major League Baseball",
+  "metric": "Mean Columnwise Mean Absolute Error",
+  "reward": "50,000 Usd",
+  "tags": [
+   "meancolumnwisemae"
+  ]
+ },
+ {
+  "title": "G2Net Gravitational Wave Detection",
+  "slug": "g2net-gravitational-wave-detection",
+  "category": "Research",
+  "deadline": "2021-09-29",
+  "teams": 1219,
+  "rank": 40,
+  "org": "European Gravitational Observatory - EGO",
+  "metric": "Area Under Receiver Operating Characteristic Curve",
+  "reward": "15,000 Usd",
+  "tags": [
+   "astronomy",
+   "signal processing",
+   "numpy",
+   "auc"
+  ]
+ },
+ {
+  "title": "Google Landmark Recognition 2021",
+  "slug": "landmark-recognition-2021",
+  "category": "Research",
+  "deadline": "2021-10-01",
+  "teams": 383,
+  "rank": 69,
+  "org": "Google",
+  "metric": "GoogleGlobalAP",
+  "reward": "Swag",
+  "tags": [
+   "computer vision",
+   "image",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Google Landmark Retrieval 2021",
+  "slug": "landmark-retrieval-2021",
+  "category": "Research",
+  "deadline": "2021-10-01",
+  "teams": 263,
+  "rank": 102,
+  "org": "Google",
+  "metric": "MAP@{K}",
+  "reward": "Swag",
+  "tags": [
+   "computer vision",
+   "image",
+   "map@{k}"
+  ]
+ },
+ {
+  "title": "RSNA-MICCAI Brain Tumor Radiogenomic Classification",
+  "slug": "rsna-miccai-brain-tumor-radiogenomic-classification",
+  "category": "Featured",
+  "deadline": "2021-10-15",
+  "teams": 1555,
+  "rank": 1477,
+  "org": "Radiological Society of North America",
+  "metric": "Area Under Receiver Operating Characteristic Curve",
+  "reward": "30,000 Usd",
+  "tags": [
+   "healthcare",
+   "image",
+   "binary classification",
+   "auc"
+  ]
+ },
+ {
+  "title": "NFL Health & Safety - Helmet Assignment",
+  "slug": "nfl-health-and-safety-helmet-assignment",
+  "category": "Featured",
+  "deadline": "2021-11-02",
+  "teams": 825,
+  "rank": 152,
+  "org": "The National Football League",
+  "metric": "NFL Helmet Identification",
+  "reward": "100,000 Usd",
+  "tags": [
+   "football",
+   "health",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Google Brain - Ventilator Pressure Prediction",
+  "slug": "ventilator-pressure-prediction",
+  "category": "Research",
+  "deadline": "2021-11-03",
+  "teams": 2605,
+  "rank": 131,
+  "org": "Google Brain",
+  "metric": "Mean Absolute Error",
+  "reward": "7,500 Usd",
+  "tags": [
+   "biology",
+   "medicine",
+   "tabular",
+   "mae"
+  ]
+ },
+ {
+  "title": "chaii - Hindi and Tamil Question Answering",
+  "slug": "chaii-hindi-and-tamil-question-answering",
+  "category": "Research",
+  "deadline": "2021-11-15",
+  "teams": 943,
+  "rank": 719,
+  "org": "Google",
+  "metric": "Jaccard",
+  "reward": "10,000 Usd",
+  "tags": [
+   "languages",
+   "text",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Lux AI",
+  "slug": "lux-ai-2021",
+  "category": "Featured",
+  "deadline": "2021-12-20",
+  "teams": 1178,
+  "rank": 43,
+  "org": "Lux AI Challenge",
+  "metric": "Lux AI 2021",
+  "reward": "10,000 Usd",
+  "tags": [
+   "video games",
+   "simulations",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Sartorius - Cell Instance Segmentation",
+  "slug": "sartorius-cell-instance-segmentation",
+  "category": "Featured",
+  "deadline": "2021-12-30",
+  "teams": 1505,
+  "rank": 105,
+  "org": "Sartorius",
+  "metric": "IntersectionOverUnionObjectSegmentation",
+  "reward": "75,000 Usd",
+  "tags": [
+   "biology",
+   "image",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Optiver Realized Volatility Prediction",
+  "slug": "optiver-realized-volatility-prediction",
+  "category": "Featured",
+  "deadline": "2022-01-10",
+  "teams": 3852,
+  "rank": 1354,
+  "org": "Optiver",
+  "metric": "Root Mean Square Percentage Error",
+  "reward": "100,000 Usd",
+  "tags": [
+   "finance",
+   "tabular",
+   "rootmeansquarepercentageerror"
+  ]
+ },
+ {
+  "title": "Santa 2021 - The Merry Movie Montage",
+  "slug": "santa-2021",
+  "category": "Featured",
+  "deadline": "2022-01-12",
+  "teams": 867,
+  "rank": 140,
+  "org": "Kaggle",
+  "metric": "Santa's Superpermutations 2021",
+  "reward": "25,000 Usd",
+  "tags": [
+   "movies and tv shows",
+   "optimization",
+   "holidays and cultural events",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "PetFinder.my - Pawpularity Contest",
+  "slug": "petfinder-pawpularity-score",
+  "category": "Research",
+  "deadline": "2022-01-14",
+  "teams": 3537,
+  "rank": 54,
+  "org": "PetFinder.my",
+  "metric": "Root Mean Squared Error",
+  "reward": "25,000 Usd",
+  "tags": [
+   "image",
+   "rmse"
+  ]
+ },
+ {
+  "title": "Tabular Playground Series - Jan 2022",
+  "slug": "tabular-playground-series-jan-2022",
+  "category": "Playground",
+  "deadline": "2022-01-31",
+  "teams": 1591,
+  "rank": null,
+  "org": "Kaggle",
+  "metric": "SMAPE",
+  "reward": "Swag",
+  "tags": [
+   "time series analysis",
+   "tabular",
+   "smape"
+  ]
+ },
+ {
+  "title": "Song Popularity Prediction",
+  "slug": "song-popularity-prediction",
+  "category": "Community",
+  "deadline": "2022-02-01",
+  "teams": 535,
+  "rank": 188,
+  "org": "",
+  "metric": "Area Under Receiver Operating Characteristic Curve",
+  "reward": "Kudos",
+  "tags": [
+   "auc"
+  ]
+ },
+ {
+  "title": "Jigsaw Rate Severity of Toxic Comments",
+  "slug": "jigsaw-toxic-severity-rating",
+  "category": "Featured",
+  "deadline": "2022-02-07",
+  "teams": 2301,
+  "rank": 191,
+  "org": "Jigsaw/Conversation AI",
+  "metric": "Jigsaw Agreement with Annotators",
+  "reward": "50,000 Usd",
+  "tags": [
+   "nlp",
+   "text",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "TensorFlow - Help Protect the Great Barrier Reef",
+  "slug": "tensorflow-great-barrier-reef",
+  "category": "Research",
+  "deadline": "2022-02-14",
+  "teams": 2025,
+  "rank": 410,
+  "org": "TensorFlow",
+  "metric": "CSIROObjectDetectionFBeta",
+  "reward": "150,000 Usd",
+  "tags": [
+   "earth and nature",
+   "image",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Feedback Prize - Evaluating Student Writing",
+  "slug": "feedback-prize-2021",
+  "category": "Featured",
+  "deadline": "2022-03-15",
+  "teams": 2058,
+  "rank": 62,
+  "org": "Georgia State University",
+  "metric": "TextOverlapFBeta",
+  "reward": "160,000 Usd",
+  "tags": [
+   "nlp",
+   "text",
+   "primary and secondary schools",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "March Machine Learning Mania 2022 - Women's",
+  "slug": "womens-march-mania-2022",
+  "category": "Featured",
+  "deadline": "2022-04-04",
+  "teams": 651,
+  "rank": 40,
+  "org": "Kaggle",
+  "metric": "Log Loss",
+  "reward": "25,000 Usd",
+  "tags": [
+   "basketball",
+   "sports",
+   "logloss"
+  ]
+ },
+ {
+  "title": "March Machine Learning Mania 2022 - Men’s",
+  "slug": "mens-march-mania-2022",
+  "category": "Featured",
+  "deadline": "2022-04-05",
+  "teams": 930,
+  "rank": 54,
+  "org": "Kaggle",
+  "metric": "Log Loss",
+  "reward": "25,000 Usd",
+  "tags": [
+   "basketball",
+   "sports",
+   "logloss"
+  ]
+ },
+ {
+  "title": "UltraMNIST Classification Challenge",
+  "slug": "ultra-mnist",
+  "category": "Community",
+  "deadline": "2022-04-14",
+  "teams": 102,
+  "rank": null,
+  "org": "",
+  "metric": "Categorization Accuracy",
+  "reward": "Kudos",
+  "tags": [
+   "categorizationaccuracy"
+  ]
+ },
+ {
+  "title": "Happywhale - Whale and Dolphin Identification",
+  "slug": "happy-whale-and-dolphin",
+  "category": "Research",
+  "deadline": "2022-04-18",
+  "teams": 1588,
+  "rank": 88,
+  "org": "Happywhale",
+  "metric": "MAP@{K}",
+  "reward": "25,000 Usd",
+  "tags": [
+   "animals",
+   "image",
+   "map@{k}"
+  ]
+ },
+ {
+  "title": "NBME - Score Clinical Patient Notes",
+  "slug": "nbme-score-clinical-patient-notes",
+  "category": "Featured",
+  "deadline": "2022-05-03",
+  "teams": 1471,
+  "rank": 185,
+  "org": "National Board of Medical Examiners",
+  "metric": "Medical Board F-Beta",
+  "reward": "50,000 Usd",
+  "tags": [
+   "education",
+   "medicine",
+   "nlp",
+   "text",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "G-Research Crypto Forecasting",
+  "slug": "g-research-crypto-forecasting",
+  "category": "Featured",
+  "deadline": "2022-05-03",
+  "teams": 1946,
+  "rank": 37,
+  "org": "G-Research",
+  "metric": "Weighted Correlation Coefficient",
+  "reward": "125,000 Usd",
+  "tags": [
+   "finance",
+   "time series analysis",
+   "tabular",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "H&M Personalized Fashion Recommendations",
+  "slug": "h-and-m-personalized-fashion-recommendations",
+  "category": "Featured",
+  "deadline": "2022-05-09",
+  "teams": 2952,
+  "rank": 538,
+  "org": "H&M Group",
+  "metric": "MAP@{K}",
+  "reward": "50,000 Usd",
+  "tags": [
+   "recommender systems",
+   "retail and shopping",
+   "map@{k}"
+  ]
+ },
+ {
+  "title": "BirdCLEF 2022",
+  "slug": "birdclef-2022",
+  "category": "Research",
+  "deadline": "2022-05-24",
+  "teams": 801,
+  "rank": 45,
+  "org": "Cornell Lab of Ornithology",
+  "metric": "Weighted Categorization Accuracy",
+  "reward": "10,000 Usd",
+  "tags": [
+   "environment",
+   "audio",
+   "weightedcategorizationaccuracy"
+  ]
+ },
+ {
+  "title": "Image Matching Challenge 2022",
+  "slug": "image-matching-challenge-2022",
+  "category": "Research",
+  "deadline": "2022-06-02",
+  "teams": 642,
+  "rank": 21,
+  "org": "Google AI",
+  "metric": "Image Matching Challenge pose mAA",
+  "reward": "10,000 Usd",
+  "tags": [
+   "computer vision",
+   "image",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "U.S. Patent Phrase to Phrase Matching",
+  "slug": "us-patent-phrase-to-phrase-matching",
+  "category": "Featured",
+  "deadline": "2022-06-20",
+  "teams": 1889,
+  "rank": 286,
+  "org": "Satsyil Corp",
+  "metric": "PearsonCorrelationCoefficient",
+  "reward": "25,000 Usd",
+  "tags": [
+   "nlp",
+   "text",
+   "pearsoncorrelationcoefficient"
+  ]
+ },
+ {
+  "title": "Foursquare - Location Matching",
+  "slug": "foursquare-location-matching",
+  "category": "Featured",
+  "deadline": "2022-07-07",
+  "teams": 1079,
+  "rank": 107,
+  "org": "Foursquare",
+  "metric": "Jaccard",
+  "reward": "25,000 Usd",
+  "tags": [
+   "geography",
+   "business",
+   "tabular",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "UW-Madison GI Tract Image Segmentation",
+  "slug": "uw-madison-gi-tract-image-segmentation",
+  "category": "Research",
+  "deadline": "2022-07-14",
+  "teams": 1548,
+  "rank": 306,
+  "org": "UW Madison",
+  "metric": "Dice3DHausdorff",
+  "reward": "25,000 Usd",
+  "tags": [
+   "medicine",
+   "image",
+   "dice3dhausdorff"
+  ]
+ },
+ {
+  "title": "Ubiquant Market Prediction",
+  "slug": "ubiquant-market-prediction",
+  "category": "Featured",
+  "deadline": "2022-07-19",
+  "teams": 2893,
+  "rank": null,
+  "org": "Ubiquant",
+  "metric": "MeanPearson",
+  "reward": "100,000 Usd",
+  "tags": [
+   "finance",
+   "tabular",
+   "meanpearson"
+  ]
+ },
+ {
+  "title": "Kore 2022",
+  "slug": "kore-2022",
+  "category": "Featured",
+  "deadline": "2022-07-26",
+  "teams": 469,
+  "rank": 55,
+  "org": "Kaggle",
+  "metric": "kore_fleets",
+  "reward": "15,000 Usd",
+  "tags": [
+   "simulations",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Google Smartphone Decimeter Challenge 2022",
+  "slug": "smartphone-decimeter-2022",
+  "category": "Research",
+  "deadline": "2022-07-29",
+  "teams": 573,
+  "rank": 289,
+  "org": "Google",
+  "metric": "SmartphoneDecimeter",
+  "reward": "10,000 Usd",
+  "tags": [
+   "research",
+   "mobile and wireless",
+   "signal processing",
+   "geospatial analysis",
+   "tabular",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Feedback Prize - Predicting Effective Arguments",
+  "slug": "feedback-prize-effectiveness",
+  "category": "Featured",
+  "deadline": "2022-08-23",
+  "teams": 1557,
+  "rank": 112,
+  "org": "Georgia State University",
+  "metric": "Multiclass Loss",
+  "reward": "55,000 Usd",
+  "tags": [
+   "nlp",
+   "text",
+   "primary and secondary schools",
+   "multiclassloss"
+  ]
+ },
+ {
+  "title": "American Express - Default Prediction",
+  "slug": "amex-default-prediction",
+  "category": "Featured",
+  "deadline": "2022-08-24",
+  "teams": 4874,
+  "rank": 561,
+  "org": "American Express",
+  "metric": "Amex Custom Gini And X% Percentage Capture",
+  "reward": "100,000 Usd",
+  "tags": [
+   "finance",
+   "tabular",
+   "binary classification",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "AI Village Capture the Flag @ DEFCON",
+  "slug": "ai-village-ctf",
+  "category": "Research",
+  "deadline": "2022-09-12",
+  "teams": 668,
+  "rank": null,
+  "org": "AI Village",
+  "metric": "Nvidia Defcon",
+  "reward": "25,000 Usd",
+  "tags": [
+   "games",
+   "puzzles",
+   "adversarial learning",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "HuBMAP + HPA - Hacking the Human Body",
+  "slug": "hubmap-organ-segmentation",
+  "category": "Research",
+  "deadline": "2022-09-22",
+  "teams": 1174,
+  "rank": 88,
+  "org": "HuBMAP + HPA",
+  "metric": "Dice",
+  "reward": "60,000 Usd",
+  "tags": [
+   "biology",
+   "computer vision",
+   "image",
+   "dice"
+  ]
+ },
+ {
+  "title": "Mayo Clinic - STRIP AI",
+  "slug": "mayo-clinic-strip-ai",
+  "category": "Research",
+  "deadline": "2022-10-05",
+  "teams": 888,
+  "rank": 754,
+  "org": "Mayo Clinic",
+  "metric": "Weighted Multiclass Loss",
+  "reward": "10,000 Usd",
+  "tags": [
+   "medicine",
+   "computer vision",
+   "classification",
+   "image",
+   "weightedmulticlassloss"
+  ]
+ },
+ {
+  "title": "JPX Tokyo Stock Exchange Prediction",
+  "slug": "jpx-tokyo-stock-exchange-prediction",
+  "category": "Featured",
+  "deadline": "2022-10-07",
+  "teams": 2033,
+  "rank": 869,
+  "org": "Japan Exchange Group",
+  "metric": "JPXSharpe",
+  "reward": "63,000 Usd",
+  "tags": [
+   "finance",
+   "tabular",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Google Universal Image Embedding",
+  "slug": "google-universal-image-embedding",
+  "category": "Research",
+  "deadline": "2022-10-10",
+  "teams": 1022,
+  "rank": 83,
+  "org": "Google",
+  "metric": "PostProcessorKernelDesc",
+  "reward": "50,000 Usd",
+  "tags": [
+   "image",
+   "multiclass classification",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "RSNA 2022 Cervical Spine Fracture Detection",
+  "slug": "rsna-2022-cervical-spine-fracture-detection",
+  "category": "Featured",
+  "deadline": "2022-10-27",
+  "teams": 883,
+  "rank": 474,
+  "org": "Radiological Society of North America",
+  "metric": "Weighted Mean Columnwise Log Loss",
+  "reward": "30,000 Usd",
+  "tags": [
+   "computer vision",
+   "image",
+   "binary classification",
+   "weightedmeancolumnwiselogloss"
+  ]
+ },
+ {
+  "title": "Google AI4Code – Understand Code in Python Notebooks",
+  "slug": "AI4Code",
+  "category": "Featured",
+  "deadline": "2022-11-10",
+  "teams": 1135,
+  "rank": 109,
+  "org": "Google and X",
+  "metric": "AI4CodeKendallTau",
+  "reward": "150,000 Usd",
+  "tags": [
+   "computer science",
+   "nlp",
+   "text",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Open Problems - Multimodal Single-Cell Integration",
+  "slug": "open-problems-multimodal",
+  "category": "Featured",
+  "deadline": "2022-11-15",
+  "teams": 1220,
+  "rank": 445,
+  "org": "Open Problems in Single-Cell Analysis",
+  "metric": "MeanPearsonOld",
+  "reward": "25,000 Usd",
+  "tags": [
+   "genetics",
+   "biotechnology",
+   "tabular",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Feedback Prize - English Language Learning",
+  "slug": "feedback-prize-english-language-learning",
+  "category": "Featured",
+  "deadline": "2022-11-29",
+  "teams": 2654,
+  "rank": 728,
+  "org": "The Learning Agency Lab",
+  "metric": "Mean Weighted Columnwise Root Mean Squared Error",
+  "reward": "55,000 Usd",
+  "tags": [
+   "education",
+   "nlp",
+   "primary and secondary schools",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "DFL - Bundesliga Data Shootout",
+  "slug": "dfl-bundesliga-data-shootout",
+  "category": "Featured",
+  "deadline": "2022-12-20",
+  "teams": 530,
+  "rank": 15,
+  "org": "Deutsche Fußball Liga e.V.",
+  "metric": "DFLEventDetectionAP",
+  "reward": "25,000 Usd",
+  "tags": [
+   "football",
+   "sports",
+   "video",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Novozymes Enzyme Stability Prediction",
+  "slug": "novozymes-enzyme-stability-prediction",
+  "category": "Featured",
+  "deadline": "2023-01-03",
+  "teams": 2482,
+  "rank": 320,
+  "org": "Novozymes",
+  "metric": "SpearmanR",
+  "reward": "25,000 Usd",
+  "tags": [
+   "chemistry",
+   "spearmanr"
+  ]
+ },
+ {
+  "title": "G2Net Detecting Continuous Gravitational Waves",
+  "slug": "g2net-detecting-continuous-gravitational-waves",
+  "category": "Research",
+  "deadline": "2023-01-03",
+  "teams": 936,
+  "rank": 166,
+  "org": "European Gravitational Observatory - EGO",
+  "metric": "Area Under Receiver Operating Characteristic Curve",
+  "reward": "25,000 Usd",
+  "tags": [
+   "astronomy",
+   "signal processing",
+   "auc"
+  ]
+ },
+ {
+  "title": "Regression with a Tabular California Housing Dataset",
+  "slug": "playground-series-s3e1",
+  "category": "Playground",
+  "deadline": "2023-01-09",
+  "teams": 689,
+  "rank": 1,
+  "org": "Kaggle",
+  "metric": "Root Mean Squared Error",
+  "reward": "Swag",
+  "tags": [
+   "housing",
+   "beginner",
+   "tabular",
+   "regression",
+   "rmse"
+  ]
+ },
+ {
+  "title": "Binary Classification with a Tabular Stroke Prediction Dataset",
+  "slug": "playground-series-s3e2",
+  "category": "Playground",
+  "deadline": "2023-01-16",
+  "teams": 770,
+  "rank": 33,
+  "org": "Kaggle",
+  "metric": "Area Under Receiver Operating Characteristic Curve",
+  "reward": "Swag",
+  "tags": [
+   "beginner",
+   "tabular",
+   "binary classification",
+   "health conditions",
+   "auc"
+  ]
+ },
+ {
+  "title": "Santa 2022 - The Christmas Card Conundrum",
+  "slug": "santa-2022",
+  "category": "Featured",
+  "deadline": "2023-01-17",
+  "teams": 874,
+  "rank": 208,
+  "org": "Kaggle",
+  "metric": "Santa's Print Shop 2022",
+  "reward": "50,000 Usd",
+  "tags": [
+   "optimization",
+   "holidays and cultural events",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Binary Classification with a Tabular Employee Attrition Dataset",
+  "slug": "playground-series-s3e3",
+  "category": "Playground",
+  "deadline": "2023-01-23",
+  "teams": 665,
+  "rank": 16,
+  "org": "Kaggle",
+  "metric": "Area Under Receiver Operating Characteristic Curve",
+  "reward": "Swag",
+  "tags": [
+   "business",
+   "beginner",
+   "tabular",
+   "binary classification",
+   "auc"
+  ]
+ },
+ {
+  "title": "Binary Classification with a Tabular Credit Card Fraud Dataset",
+  "slug": "playground-series-s3e4",
+  "category": "Playground",
+  "deadline": "2023-01-30",
+  "teams": 641,
+  "rank": 70,
+  "org": "Kaggle",
+  "metric": "Area Under Receiver Operating Characteristic Curve",
+  "reward": "Swag",
+  "tags": [
+   "beginner",
+   "tabular",
+   "binary classification",
+   "auc"
+  ]
+ },
+ {
+  "title": "OTTO – Multi-Objective Recommender System",
+  "slug": "otto-recommender-system",
+  "category": "Featured",
+  "deadline": "2023-01-31",
+  "teams": 2574,
+  "rank": 401,
+  "org": "Otto (GmbH & Co KG)",
+  "metric": "WeightedRecall@{K}",
+  "reward": "30,000 Usd",
+  "tags": [
+   "recommender systems",
+   "retail and shopping",
+   "weightedrecall@{k}"
+  ]
+ },
+ {
+  "title": "Ordinal Regression with a Tabular Wine Quality Dataset",
+  "slug": "playground-series-s3e5",
+  "category": "Playground",
+  "deadline": "2023-02-13",
+  "teams": 901,
+  "rank": 31,
+  "org": "Kaggle",
+  "metric": "Cohen Kappa Score",
+  "reward": "Swag",
+  "tags": [
+   "beginner",
+   "tabular",
+   "cohen kappa score"
+  ]
+ },
+ {
+  "title": "Regression with a Tabular Paris Housing Price Dataset",
+  "slug": "playground-series-s3e6",
+  "category": "Playground",
+  "deadline": "2023-02-20",
+  "teams": 703,
+  "rank": 8,
+  "org": "Kaggle",
+  "metric": "Root Mean Squared Error",
+  "reward": "Swag",
+  "tags": [
+   "housing",
+   "beginner",
+   "tabular",
+   "rmse"
+  ]
+ },
+ {
+  "title": "RSNA Screening Mammography Breast Cancer Detection",
+  "slug": "rsna-breast-cancer-detection",
+  "category": "Featured",
+  "deadline": "2023-02-27",
+  "teams": 1687,
+  "rank": 31,
+  "org": "Radiological Society of North America",
+  "metric": "Probabilistic F-Score Beta (Micro)",
+  "reward": "50,000 Usd",
+  "tags": [
+   "binary classification",
+   "image classification",
+   "probfscorebetamicro"
+  ]
+ },
+ {
+  "title": "Binary Classification with a Tabular Reservation Cancellation Dataset",
+  "slug": "playground-series-s3e7",
+  "category": "Playground",
+  "deadline": "2023-02-27",
+  "teams": 678,
+  "rank": 113,
+  "org": "Kaggle",
+  "metric": "Area Under Receiver Operating Characteristic Curve",
+  "reward": "Swag",
+  "tags": [
+   "beginner",
+   "tabular",
+   "binary classification",
+   "auc"
+  ]
+ },
+ {
+  "title": "1st and Future - Player Contact Detection",
+  "slug": "nfl-player-contact-detection",
+  "category": "Featured",
+  "deadline": "2023-03-01",
+  "teams": 939,
+  "rank": 582,
+  "org": "The National Football League",
+  "metric": "Matthews correlation coefficient",
+  "reward": "100,000 Usd",
+  "tags": [
+   "football",
+   "health",
+   "tabular",
+   "video",
+   "matthewscorrelationcoefficient"
+  ]
+ },
+ {
+  "title": "Regression with a Tabular Gemstone Price Dataset",
+  "slug": "playground-series-s3e8",
+  "category": "Playground",
+  "deadline": "2023-03-06",
+  "teams": 734,
+  "rank": 6,
+  "org": "Kaggle",
+  "metric": "Root Mean Squared Error",
+  "reward": "Swag",
+  "tags": [
+   "beginner",
+   "tabular",
+   "regression",
+   "rmse"
+  ]
+ },
+ {
+  "title": "Regression with a Tabular Concrete Strength Dataset",
+  "slug": "playground-series-s3e9",
+  "category": "Playground",
+  "deadline": "2023-03-13",
+  "teams": 765,
+  "rank": 16,
+  "org": "Kaggle",
+  "metric": "Root Mean Squared Error",
+  "reward": "Swag",
+  "tags": [
+   "beginner",
+   "tabular",
+   "regression",
+   "rmse"
+  ]
+ },
+ {
+  "title": "Learning Equality - Curriculum Recommendations",
+  "slug": "learning-equality-curriculum-recommendations",
+  "category": "Featured",
+  "deadline": "2023-03-14",
+  "teams": 1057,
+  "rank": 195,
+  "org": "The Learning Agency Lab",
+  "metric": "F-Score Beta (Micro)",
+  "reward": "55,000 Usd",
+  "tags": [
+   "education",
+   "tabular",
+   "primary and secondary schools",
+   "fscorebetamicro"
+  ]
+ },
+ {
+  "title": "Binary Classification with a Tabular Pulsar Dataset",
+  "slug": "playground-series-s3e10",
+  "category": "Playground",
+  "deadline": "2023-03-20",
+  "teams": 807,
+  "rank": 150,
+  "org": "Kaggle",
+  "metric": "Log Loss",
+  "reward": "Swag",
+  "tags": [
+   "beginner",
+   "tabular",
+   "logloss"
+  ]
+ },
+ {
+  "title": "Regression with a Tabular Media Campaign Cost Dataset",
+  "slug": "playground-series-s3e11",
+  "category": "Playground",
+  "deadline": "2023-04-03",
+  "teams": 952,
+  "rank": 267,
+  "org": "Kaggle",
+  "metric": "Mean Squared Log Error",
+  "reward": "Swag",
+  "tags": [
+   "beginner",
+   "tabular",
+   "regression",
+   "mean squared log error"
+  ]
+ },
+ {
+  "title": "March Machine Learning Mania 2023",
+  "slug": "march-machine-learning-mania-2023",
+  "category": "Featured",
+  "deadline": "2023-04-04",
+  "teams": 1033,
+  "rank": 468,
+  "org": "Kaggle",
+  "metric": "Mean Squared Error",
+  "reward": "50,000 Usd",
+  "tags": [
+   "basketball",
+   "sports",
+   "mse"
+  ]
+ },
+ {
+  "title": "Binary Classification with a Tabular Kidney Stone Prediction Dataset",
+  "slug": "playground-series-s3e12",
+  "category": "Playground",
+  "deadline": "2023-04-17",
+  "teams": 1088,
+  "rank": 24,
+  "org": "Kaggle",
+  "metric": "sklearn_roc_auc_score",
+  "reward": "Swag",
+  "tags": [
+   "beginner",
+   "tabular",
+   "binary classification",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "IceCube - Neutrinos in Deep Ice",
+  "slug": "icecube-neutrinos-in-deep-ice",
+  "category": "Research",
+  "deadline": "2023-04-19",
+  "teams": 812,
+  "rank": 102,
+  "org": "IceCube Neutrino Observatory",
+  "metric": "MeanAngularError",
+  "reward": "50,000 Usd",
+  "tags": [
+   "astronomy",
+   "physics",
+   "tabular",
+   "meanangularerror"
+  ]
+ },
+ {
+  "title": "Google - Isolated Sign Language Recognition",
+  "slug": "asl-signs",
+  "category": "Research",
+  "deadline": "2023-05-01",
+  "teams": 1165,
+  "rank": 224,
+  "org": "Google",
+  "metric": "PostProcessorKernelDesc",
+  "reward": "100,000 Usd",
+  "tags": [
+   "multiclass classification",
+   "video classification",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Classification with a Tabular Vector Borne Disease Dataset",
+  "slug": "playground-series-s3e13",
+  "category": "Playground",
+  "deadline": "2023-05-01",
+  "teams": 934,
+  "rank": 582,
+  "org": "Kaggle",
+  "metric": "MAP@{K}",
+  "reward": "Swag",
+  "tags": [
+   "beginner",
+   "tabular",
+   "multiclass classification",
+   "health conditions",
+   "map@{k}"
+  ]
+ },
+ {
+  "title": "Lux AI Season 2",
+  "slug": "lux-ai-season-2",
+  "category": "Featured",
+  "deadline": "2023-05-08",
+  "teams": 646,
+  "rank": 130,
+  "org": "Lux AI Challenge",
+  "metric": "lux_ai_s2",
+  "reward": "55,000 Usd",
+  "tags": [
+   "video games",
+   "simulations",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Stable Diffusion - Image to Prompts",
+  "slug": "stable-diffusion-image-to-prompts",
+  "category": "Featured",
+  "deadline": "2023-05-15",
+  "teams": 1231,
+  "rank": 83,
+  "org": "Kaggle",
+  "metric": "MeanCosineSimilarity",
+  "reward": "50,000 Usd",
+  "tags": [
+   "image",
+   "text",
+   "image-to-text",
+   "meancosinesimilarity"
+  ]
+ },
+ {
+  "title": "Regression with a Wild Blueberry Yield Dataset",
+  "slug": "playground-series-s3e14",
+  "category": "Playground",
+  "deadline": "2023-05-15",
+  "teams": 1875,
+  "rank": 766,
+  "org": "Kaggle",
+  "metric": "Mean Absolute Error",
+  "reward": "Swag",
+  "tags": [
+   "beginner",
+   "tabular",
+   "regression",
+   "mean absolute error"
+  ]
+ },
+ {
+  "title": "AMP®-Parkinson's Disease Progression Prediction",
+  "slug": "amp-parkinsons-disease-progression-prediction",
+  "category": "Featured",
+  "deadline": "2023-05-18",
+  "teams": 1805,
+  "rank": 732,
+  "org": "AMP®-PD",
+  "metric": "smape_plus_1",
+  "reward": "60,000 Usd",
+  "tags": [
+   "biology",
+   "tabular",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "FathomNet 2023",
+  "slug": "fathomnet-out-of-sample-detection",
+  "category": "Research",
+  "deadline": "2023-05-23",
+  "teams": 69,
+  "rank": null,
+  "org": "Fine-Grained Visual Categorization",
+  "metric": "FathomNet 2023",
+  "reward": "Knowledge",
+  "tags": [
+   "earth and nature",
+   "computer vision",
+   "classification",
+   "image",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "BirdCLEF 2023",
+  "slug": "birdclef-2023",
+  "category": "Research",
+  "deadline": "2023-05-24",
+  "teams": 1189,
+  "rank": 37,
+  "org": "Cornell Lab of Ornithology",
+  "metric": "buffered_cmAP",
+  "reward": "50,000 Usd",
+  "tags": [
+   "animals",
+   "environment",
+   "multiclass classification",
+   "audio",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Feature Imputation with a Heat Flux Dataset",
+  "slug": "playground-series-s3e15",
+  "category": "Playground",
+  "deadline": "2023-05-29",
+  "teams": 693,
+  "rank": 9,
+  "org": "Kaggle",
+  "metric": "Root Mean Squared Error",
+  "reward": "Swag",
+  "tags": [
+   "physics",
+   "beginner",
+   "tabular",
+   "regression",
+   "rmse"
+  ]
+ },
+ {
+  "title": "Parkinson's Freezing of Gait Prediction",
+  "slug": "tlvmc-parkinsons-freezing-gait-prediction",
+  "category": "Research",
+  "deadline": "2023-06-08",
+  "teams": 1379,
+  "rank": 664,
+  "org": "THE MICHAEL J. FOX FOUNDATION",
+  "metric": "sklearn_average_precision_score",
+  "reward": "100,000 Usd",
+  "tags": [
+   "medicine",
+   "time series analysis",
+   "multiclass classification",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Image Matching Challenge 2023",
+  "slug": "image-matching-challenge-2023",
+  "category": "Research",
+  "deadline": "2023-06-12",
+  "teams": 494,
+  "rank": 106,
+  "org": "Google AI",
+  "metric": "imc2023",
+  "reward": "50,000 Usd",
+  "tags": [
+   "computer vision",
+   "image",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Regression with a Crab Age Dataset",
+  "slug": "playground-series-s3e16",
+  "category": "Playground",
+  "deadline": "2023-06-12",
+  "teams": 1429,
+  "rank": 61,
+  "org": "Kaggle",
+  "metric": "Mean Absolute Error",
+  "reward": "Swag",
+  "tags": [
+   "animals",
+   "beginner",
+   "tabular",
+   "regression",
+   "mean absolute error"
+  ]
+ },
+ {
+  "title": "Vesuvius Challenge - Ink Detection",
+  "slug": "vesuvius-challenge-ink-detection",
+  "category": "Featured",
+  "deadline": "2023-06-14",
+  "teams": 1249,
+  "rank": 113,
+  "org": "Vesuvius Challenge",
+  "metric": "DiceFBeta",
+  "reward": "1,000,000 Usd",
+  "tags": [
+   "history",
+   "image text recognition",
+   "image segmentation",
+   "dicefbeta"
+  ]
+ },
+ {
+  "title": "GoDaddy - Microbusiness Density Forecasting",
+  "slug": "godaddy-microbusiness-density-forecasting",
+  "category": "Featured",
+  "deadline": "2023-06-16",
+  "teams": 3547,
+  "rank": 692,
+  "org": "GoDaddy",
+  "metric": "SMAPE",
+  "reward": "60,000 Usd",
+  "tags": [
+   "business",
+   "tabular",
+   "smape"
+  ]
+ },
+ {
+  "title": "Benetech - Making Graphs Accessible",
+  "slug": "benetech-making-graphs-accessible",
+  "category": "Featured",
+  "deadline": "2023-06-19",
+  "teams": 608,
+  "rank": 354,
+  "org": "Benetech",
+  "metric": "Benetech Mixed Data Type Matching Score",
+  "reward": "50,000 Usd",
+  "tags": [
+   "education",
+   "computer vision",
+   "image",
+   "primary and secondary schools",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Binary Classification of Machine Failures",
+  "slug": "playground-series-s3e17",
+  "category": "Playground",
+  "deadline": "2023-06-26",
+  "teams": 1502,
+  "rank": 156,
+  "org": "Kaggle",
+  "metric": "Roc Auc Score",
+  "reward": "Swag",
+  "tags": [
+   "beginner",
+   "tabular",
+   "roc auc score"
+  ]
+ },
+ {
+  "title": "Predict Student Performance from Game Play",
+  "slug": "predict-student-performance-from-game-play",
+  "category": "Featured",
+  "deadline": "2023-06-28",
+  "teams": 2051,
+  "rank": 368,
+  "org": "The Learning Agency Lab",
+  "metric": "F-Score (Macro)",
+  "reward": "55,000 Usd",
+  "tags": [
+   "tabular",
+   "binary classification",
+   "fscoremacro"
+  ]
+ },
+ {
+  "title": "Explore Multi-Label Classification with an Enzyme Substrate Dataset",
+  "slug": "playground-series-s3e18",
+  "category": "Playground",
+  "deadline": "2023-07-10",
+  "teams": 1047,
+  "rank": 157,
+  "org": "Kaggle",
+  "metric": "Roc Auc Score",
+  "reward": "Swag",
+  "tags": [
+   "beginner",
+   "tabular",
+   "binary classification",
+   "multilabel classification",
+   "roc auc score"
+  ]
+ },
+ {
+  "title": "2023 Kaggle AI Report",
+  "slug": "2023-kaggle-ai-report",
+  "category": "Analytics",
+  "deadline": "2023-07-16",
+  "teams": 220,
+  "rank": null,
+  "org": "Kaggle",
+  "metric": "Mean Absolute Error",
+  "reward": "70,000 Usd",
+  "tags": [
+   "research",
+   "artificial intelligence",
+   "computer science",
+   "deep learning",
+   "mean absolute error"
+  ]
+ },
+ {
+  "title": "HuBMAP - Hacking the Human Vasculature",
+  "slug": "hubmap-hacking-the-human-vasculature",
+  "category": "Research",
+  "deadline": "2023-07-31",
+  "teams": 1021,
+  "rank": 667,
+  "org": "HuBMAP",
+  "metric": "OpenImagesObjDetectionSegmentationAP",
+  "reward": "50,000 Usd",
+  "tags": [
+   "health",
+   "image segmentation",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Forecasting Mini-Course Sales",
+  "slug": "playground-series-s3e19",
+  "category": "Playground",
+  "deadline": "2023-07-31",
+  "teams": 1172,
+  "rank": 125,
+  "org": "Kaggle",
+  "metric": "SMAPE",
+  "reward": "Swag",
+  "tags": [
+   "beginner",
+   "time series analysis",
+   "tabular",
+   "smape"
+  ]
+ },
+ {
+  "title": "Google Research - Identify Contrails to Reduce Global Warming",
+  "slug": "google-research-identify-contrails-reduce-global-warming",
+  "category": "Research",
+  "deadline": "2023-08-09",
+  "teams": 954,
+  "rank": 281,
+  "org": "Google AI",
+  "metric": "contrails_global_dice",
+  "reward": "50,000 Usd",
+  "tags": [
+   "weather and climate",
+   "computer vision",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "ICR - Identifying Age-Related Conditions",
+  "slug": "icr-identify-age-related-conditions",
+  "category": "Featured",
+  "deadline": "2023-08-10",
+  "teams": 6430,
+  "rank": 1376,
+  "org": "InVitro Cell Research",
+  "metric": "Weighted Multiclass Loss",
+  "reward": "60,000 Usd",
+  "tags": [
+   "health",
+   "tabular",
+   "binary classification",
+   "weightedmulticlassloss"
+  ]
+ },
+ {
+  "title": "Predict CO2 Emissions in Rwanda",
+  "slug": "playground-series-s3e20",
+  "category": "Playground",
+  "deadline": "2023-08-21",
+  "teams": 1440,
+  "rank": 161,
+  "org": "Kaggle",
+  "metric": "Root Mean Squared Error",
+  "reward": "Swag",
+  "tags": [
+   "beginner",
+   "time series analysis",
+   "tabular",
+   "rmse"
+  ]
+ },
+ {
+  "title": "Google - American Sign Language Fingerspelling Recognition",
+  "slug": "asl-fingerspelling",
+  "category": "Research",
+  "deadline": "2023-08-24",
+  "teams": 1314,
+  "rank": 334,
+  "org": "Google",
+  "metric": "PostProcessorKernelDesc",
+  "reward": "200,000 Usd",
+  "tags": [
+   "video classification",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Improve a Fixed Model the Data-Centric Way!",
+  "slug": "playground-series-s3e21",
+  "category": "Playground",
+  "deadline": "2023-09-11",
+  "teams": 955,
+  "rank": null,
+  "org": "Kaggle",
+  "metric": "59109-datacentric-playground",
+  "reward": "Swag",
+  "tags": [
+   "beginner",
+   "data cleaning",
+   "tabular",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Kaggle - LLM Science Exam",
+  "slug": "kaggle-llm-science-exam",
+  "category": "Featured",
+  "deadline": "2023-10-10",
+  "teams": 2664,
+  "rank": 513,
+  "org": "Kaggle",
+  "metric": "MAP@{K}",
+  "reward": "50,000 Usd",
+  "tags": [
+   "physics",
+   "nlp",
+   "map@{k}"
+  ]
+ },
+ {
+  "title": "CommonLit - Evaluate Student Summaries",
+  "slug": "commonlit-evaluate-student-summaries",
+  "category": "Featured",
+  "deadline": "2023-10-11",
+  "teams": 2064,
+  "rank": 146,
+  "org": "The Learning Agency Lab",
+  "metric": "Mean Weighted Columnwise Root Mean Squared Error",
+  "reward": "60,000 Usd",
+  "tags": [
+   "education",
+   "nlp",
+   "primary and secondary schools",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "RSNA 2023 Abdominal Trauma Detection",
+  "slug": "rsna-2023-abdominal-trauma-detection",
+  "category": "Featured",
+  "deadline": "2023-10-15",
+  "teams": 1125,
+  "rank": 230,
+  "org": "Radiological Society of North America",
+  "metric": "RSNA Trauma Metric",
+  "reward": "50,000 Usd",
+  "tags": [
+   "computer vision",
+   "image",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Bengali.AI Speech Recognition",
+  "slug": "bengaliai-speech",
+  "category": "Research",
+  "deadline": "2023-10-17",
+  "teams": 744,
+  "rank": 141,
+  "org": "Bengali.AI",
+  "metric": "Word Error Rate",
+  "reward": "53,000 Usd",
+  "tags": [
+   "audio",
+   "automatic speech recognition",
+   "speech-to-text",
+   "bengali",
+   "word error rate"
+  ]
+ },
+ {
+  "title": "Binary Classification with a Software Defects Dataset",
+  "slug": "playground-series-s3e23",
+  "category": "Playground",
+  "deadline": "2023-10-23",
+  "teams": 1702,
+  "rank": null,
+  "org": "Kaggle",
+  "metric": "Roc Auc Score",
+  "reward": "Swag",
+  "tags": [
+   "beginner",
+   "tabular",
+   "binary classification",
+   "roc auc score"
+  ]
+ },
+ {
+  "title": "AI Village Capture the Flag @ DEFCON31",
+  "slug": "ai-village-capture-the-flag-defcon31",
+  "category": "Featured",
+  "deadline": "2023-11-09",
+  "teams": 1344,
+  "rank": null,
+  "org": "AI Village",
+  "metric": "Flag_Metric",
+  "reward": "50,000 Usd",
+  "tags": [
+   "games",
+   "puzzles",
+   "adversarial learning",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Binary Prediction of Smoker Status using Bio-Signals",
+  "slug": "playground-series-s3e24",
+  "category": "Playground",
+  "deadline": "2023-11-13",
+  "teams": 1908,
+  "rank": 123,
+  "org": "Kaggle",
+  "metric": "Roc Auc Score",
+  "reward": "Swag",
+  "tags": [
+   "health",
+   "beginner",
+   "tabular",
+   "binary classification",
+   "roc auc score"
+  ]
+ },
+ {
+  "title": "Google - Fast or Slow? Predict AI Model Runtime",
+  "slug": "predict-ai-model-runtime",
+  "category": "Research",
+  "deadline": "2023-11-17",
+  "teams": 616,
+  "rank": 153,
+  "org": "Google",
+  "metric": "58266_TpuGraphsEval",
+  "reward": "50,000 Usd",
+  "tags": [
+   "artificial intelligence",
+   "tpu",
+   "retrieval/ranking",
+   "graph",
+   "graph neural network",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "NeurIPS 2023 - Machine Unlearning",
+  "slug": "neurips-2023-machine-unlearning",
+  "category": "Research",
+  "deadline": "2023-11-29",
+  "teams": 1188,
+  "rank": 294,
+  "org": "Google",
+  "metric": "56167-unlearn-metric",
+  "reward": "50,000 Usd",
+  "tags": [
+   "research",
+   "deep learning",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Open Problems – Single-Cell Perturbations",
+  "slug": "open-problems-single-cell-perturbations",
+  "category": "Featured",
+  "deadline": "2023-11-30",
+  "teams": 1097,
+  "rank": 52,
+  "org": "Open Problems in Single-Cell Analysis",
+  "metric": "Weighted Rowwise Root Mean Squared Error",
+  "reward": "100,000 Usd",
+  "tags": [
+   "genetics",
+   "biotechnology",
+   "tabular",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Regression with a Mohs Hardness Dataset",
+  "slug": "playground-series-s3e25",
+  "category": "Playground",
+  "deadline": "2023-12-04",
+  "teams": 1632,
+  "rank": 459,
+  "org": "Kaggle",
+  "metric": "Median Absolute Error",
+  "reward": "Swag",
+  "tags": [
+   "earth science",
+   "beginner",
+   "tabular",
+   "regression",
+   "median absolute error"
+  ]
+ },
+ {
+  "title": "Child Mind Institute - Detect Sleep States",
+  "slug": "child-mind-institute-detect-sleep-states",
+  "category": "Featured",
+  "deadline": "2023-12-05",
+  "teams": 1877,
+  "rank": 145,
+  "org": "Child Mind Institute",
+  "metric": "Event Detection AP",
+  "reward": "50,000 Usd",
+  "tags": [
+   "health",
+   "time series analysis",
+   "multiclass classification",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Stanford Ribonanza RNA Folding",
+  "slug": "stanford-ribonanza-rna-folding",
+  "category": "Research",
+  "deadline": "2023-12-07",
+  "teams": 755,
+  "rank": 258,
+  "org": "Stanford University",
+  "metric": "Mean Absolute Error",
+  "reward": "100,000 Usd",
+  "tags": [
+   "video games",
+   "biology",
+   "chemistry",
+   "biotechnology",
+   "regression",
+   "mean absolute error"
+  ]
+ },
+ {
+  "title": "CAFA 5 Protein Function Prediction",
+  "slug": "cafa-5-protein-function-prediction",
+  "category": "Research",
+  "deadline": "2023-12-20",
+  "teams": 1625,
+  "rank": 156,
+  "org": "Critical Assessment of Functional Annotation",
+  "metric": "PostProcessorKernelDesc",
+  "reward": "50,000 Usd",
+  "tags": [
+   "biology",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Multi-Class Prediction of Cirrhosis Outcomes",
+  "slug": "playground-series-s3e26",
+  "category": "Playground",
+  "deadline": "2024-01-01",
+  "teams": 1661,
+  "rank": 4,
+  "org": "Kaggle",
+  "metric": "Log Loss",
+  "reward": "Swag",
+  "tags": [
+   "beginner",
+   "time series analysis",
+   "tabular",
+   "multiclass classification",
+   "log loss"
+  ]
+ },
+ {
+  "title": "UBC Ovarian Cancer Subtype Classification and Outlier Detection (UBC-OCEAN)",
+  "slug": "UBC-OCEAN",
+  "category": "Research",
+  "deadline": "2024-01-03",
+  "teams": 1326,
+  "rank": 257,
+  "org": "UBC",
+  "metric": "Balanced Accuracy Score",
+  "reward": "50,000 Usd",
+  "tags": [
+   "classification",
+   "image",
+   "balanced accuracy score"
+  ]
+ },
+ {
+  "title": "Linking Writing Processes to Writing Quality",
+  "slug": "linking-writing-processes-to-writing-quality",
+  "category": "Featured",
+  "deadline": "2024-01-09",
+  "teams": 1876,
+  "rank": 432,
+  "org": "The Learning Agency Lab",
+  "metric": "Mean Squared Error",
+  "reward": "55,000 Usd",
+  "tags": [
+   "education",
+   "nlp",
+   "primary and secondary schools",
+   "mean squared error"
+  ]
+ },
+ {
+  "title": "LLM - Detect AI Generated Text",
+  "slug": "llm-detect-ai-generated-text",
+  "category": "Featured",
+  "deadline": "2024-01-22",
+  "teams": 4358,
+  "rank": 233,
+  "org": "The Learning Agency Lab",
+  "metric": "Roc Auc Score",
+  "reward": "110,000 Usd",
+  "tags": [
+   "education",
+   "binary classification",
+   "primary and secondary schools",
+   "text generation",
+   "roc auc score"
+  ]
+ },
+ {
+  "title": "Santa 2023 - The Polytope Permutation Puzzle",
+  "slug": "santa-2023",
+  "category": "Featured",
+  "deadline": "2024-01-31",
+  "teams": 1054,
+  "rank": 150,
+  "org": "Kaggle",
+  "metric": "Santa 2023 Metric",
+  "reward": "50,000 Usd",
+  "tags": [
+   "optimization",
+   "holidays and cultural events",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Binary Classification with a Bank Churn Dataset",
+  "slug": "playground-series-s4e1",
+  "category": "Playground",
+  "deadline": "2024-01-31",
+  "teams": 3632,
+  "rank": 466,
+  "org": "Kaggle",
+  "metric": "Roc Auc Score",
+  "reward": "Swag",
+  "tags": [
+   "banking",
+   "beginner",
+   "tabular",
+   "binary classification",
+   "roc auc score"
+  ]
+ },
+ {
+  "title": "SenNet + HOA - Hacking the Human Vasculature in 3D",
+  "slug": "blood-vessel-segmentation",
+  "category": "Research",
+  "deadline": "2024-02-06",
+  "teams": 1149,
+  "rank": 645,
+  "org": "SenNet + HOA",
+  "metric": "Surface Dice Metric",
+  "reward": "80,000 Usd",
+  "tags": [
+   "health",
+   "computer vision",
+   "image segmentation",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Multi-Class Prediction of Obesity Risk",
+  "slug": "playground-series-s4e2",
+  "category": "Playground",
+  "deadline": "2024-02-29",
+  "teams": 3587,
+  "rank": 4,
+  "org": "Kaggle",
+  "metric": "Accuracy Score",
+  "reward": "Swag",
+  "tags": [
+   "beginner",
+   "time series analysis",
+   "tabular",
+   "multiclass classification",
+   "accuracy score"
+  ]
+ },
+ {
+  "title": "Optiver - Trading at the Close",
+  "slug": "optiver-trading-at-the-close",
+  "category": "Featured",
+  "deadline": "2024-03-22",
+  "teams": 4436,
+  "rank": null,
+  "org": "Optiver",
+  "metric": "Mean Columnwise Mean Absolute Error",
+  "reward": "100,000 Usd",
+  "tags": [
+   "finance",
+   "tabular",
+   "meancolumnwisemae"
+  ]
+ },
+ {
+  "title": "Steel Plate Defect Prediction",
+  "slug": "playground-series-s4e3",
+  "category": "Playground",
+  "deadline": "2024-03-31",
+  "teams": 2199,
+  "rank": 303,
+  "org": "Kaggle",
+  "metric": "Mean Columnwise Area Under Receiver Operating Characteristic Curve",
+  "reward": "Swag",
+  "tags": [
+   "manufacturing",
+   "beginner",
+   "tabular",
+   "binary classification",
+   "multiclass classification",
+   "mcauc"
+  ]
+ },
+ {
+  "title": "HMS - Harmful Brain Activity Classification",
+  "slug": "hms-harmful-brain-activity-classification",
+  "category": "Research",
+  "deadline": "2024-04-08",
+  "teams": 2767,
+  "rank": 263,
+  "org": "Harvard Medical School",
+  "metric": "Kullback Leibler Divergence",
+  "reward": "50,000 Usd",
+  "tags": [
+   "research",
+   "healthcare",
+   "signal processing",
+   "tabular",
+   "kullback leibler divergence"
+  ]
+ },
+ {
+  "title": "March Machine Learning Mania 2024",
+  "slug": "march-machine-learning-mania-2024",
+  "category": "Featured",
+  "deadline": "2024-04-09",
+  "teams": 820,
+  "rank": null,
+  "org": "Kaggle",
+  "metric": "March Mania 2024 Metric",
+  "reward": "50,000 Usd",
+  "tags": [
+   "basketball",
+   "sports",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Google – AI Assistants for Data Tasks with Gemma",
+  "slug": "data-assistants-with-gemma",
+  "category": "Analytics",
+  "deadline": "2024-04-14",
+  "teams": null,
+  "rank": null,
+  "org": "Google",
+  "metric": "",
+  "reward": "50,000 Usd",
+  "tags": [
+   "artificial intelligence",
+   "text generation"
+  ]
+ },
+ {
+  "title": "LLM Prompt Recovery",
+  "slug": "llm-prompt-recovery",
+  "category": "Featured",
+  "deadline": "2024-04-16",
+  "teams": 2175,
+  "rank": 242,
+  "org": "Kaggle",
+  "metric": "LLM Nerd-Off Sharpened Cosine Similarity",
+  "reward": "200,000 Usd",
+  "tags": [
+   "artificial intelligence",
+   "nlp",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "The Learning Agency Lab - PII Data Detection",
+  "slug": "pii-detection-removal-from-educational-data",
+  "category": "Featured",
+  "deadline": "2024-04-23",
+  "teams": 2048,
+  "rank": 202,
+  "org": "The Learning Agency Lab",
+  "metric": "TLAL_F_beta",
+  "reward": "60,000 Usd",
+  "tags": [
+   "education",
+   "classification",
+   "text classification",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Enefit - Predict Energy Behavior of Prosumers",
+  "slug": "predict-energy-behavior-of-prosumers",
+  "category": "Featured",
+  "deadline": "2024-04-30",
+  "teams": 2731,
+  "rank": 1296,
+  "org": "Eesti Energia",
+  "metric": "Mean Absolute Error",
+  "reward": "50,000 Usd",
+  "tags": [
+   "energy",
+   "time series analysis",
+   "tabular",
+   "mae"
+  ]
+ },
+ {
+  "title": "Regression with an Abalone Dataset",
+  "slug": "playground-series-s4e4",
+  "category": "Playground",
+  "deadline": "2024-04-30",
+  "teams": 2606,
+  "rank": 59,
+  "org": "Kaggle",
+  "metric": "Mean Squared Log Error",
+  "reward": "Swag",
+  "tags": [
+   "beginner",
+   "tabular",
+   "regression",
+   "mean squared log error"
+  ]
+ },
+ {
+  "title": "Google Smartphone Decimeter Challenge 2023-2024",
+  "slug": "smartphone-decimeter-2023",
+  "category": "Community",
+  "deadline": "2024-05-23",
+  "teams": 279,
+  "rank": 132,
+  "org": "Google",
+  "metric": "SmartphoneDecimeter",
+  "reward": "15,000 Usd",
+  "tags": [
+   "research",
+   "mobile and wireless",
+   "signal processing",
+   "geospatial analysis",
+   "tabular",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "GeoLifeCLEF 2024 @ LifeCLEF & CVPR-FGVC",
+  "slug": "geolifeclef-2024",
+  "category": "Research",
+  "deadline": "2024-05-24",
+  "teams": 51,
+  "rank": null,
+  "org": "Fine-Grained Visual Categorization",
+  "metric": "F-Score Beta (Micro)",
+  "reward": "Knowledge",
+  "tags": [
+   "environment",
+   "geospatial analysis",
+   "image",
+   "fscorebetamicro"
+  ]
+ },
+ {
+  "title": "Home Credit - Credit Risk Model Stability",
+  "slug": "home-credit-credit-risk-model-stability",
+  "category": "Featured",
+  "deadline": "2024-05-27",
+  "teams": 3856,
+  "rank": 1414,
+  "org": "Home Credit Group",
+  "metric": "Home Credit 2023 - Gini Stability",
+  "reward": "105,000 Usd",
+  "tags": [
+   "banking",
+   "tabular",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Regression with a Flood Prediction Dataset",
+  "slug": "playground-series-s4e5",
+  "category": "Playground",
+  "deadline": "2024-05-31",
+  "teams": 2788,
+  "rank": 893,
+  "org": "Kaggle",
+  "metric": "R2 Score",
+  "reward": "Swag",
+  "tags": [
+   "beginner",
+   "logistic regression",
+   "tabular",
+   "r2 score"
+  ]
+ },
+ {
+  "title": "Image Matching Challenge 2024 - Hexathlon",
+  "slug": "image-matching-challenge-2024",
+  "category": "Research",
+  "deadline": "2024-06-03",
+  "teams": 929,
+  "rank": 16,
+  "org": "Czech Technical University in Prague",
+  "metric": "mAA-on-camera-centers-with-registration",
+  "reward": "50,000 Usd",
+  "tags": [
+   "computer vision",
+   "image",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "BirdCLEF 2024",
+  "slug": "birdclef-2024",
+  "category": "Research",
+  "deadline": "2024-06-10",
+  "teams": 974,
+  "rank": 289,
+  "org": "Cornell Lab of Ornithology",
+  "metric": "Birdclef ROC AUC",
+  "reward": "50,000 Usd",
+  "tags": [
+   "multiclass classification",
+   "audio",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "AI Mathematical Olympiad - Progress Prize 1",
+  "slug": "ai-mathematical-olympiad-prize",
+  "category": "Featured",
+  "deadline": "2024-06-27",
+  "teams": 1161,
+  "rank": 598,
+  "org": "AI|MO",
+  "metric": "Accuracy Score",
+  "reward": "1,048,576 Usd",
+  "tags": [
+   "nlp",
+   "mathematics",
+   "accuracy score"
+  ]
+ },
+ {
+  "title": "Classification with an Academic Success Dataset",
+  "slug": "playground-series-s4e6",
+  "category": "Playground",
+  "deadline": "2024-06-30",
+  "teams": 2684,
+  "rank": 333,
+  "org": "Kaggle",
+  "metric": "Accuracy Score",
+  "reward": "Swag",
+  "tags": [
+   "education",
+   "beginner",
+   "tabular",
+   "accuracy score"
+  ]
+ },
+ {
+  "title": "Learning Agency Lab - Automated Essay Scoring 2.0",
+  "slug": "learning-agency-lab-automated-essay-scoring-2",
+  "category": "Featured",
+  "deadline": "2024-07-02",
+  "teams": 2706,
+  "rank": 389,
+  "org": "The Learning Agency Lab",
+  "metric": "Cohen Kappa Score",
+  "reward": "50,000 Usd",
+  "tags": [
+   "education",
+   "nlp",
+   "primary and secondary schools",
+   "cohen kappa score"
+  ]
+ },
+ {
+  "title": "NeurIPS 2024 - Predict New Medicines with BELKA",
+  "slug": "leash-BELKA",
+  "category": "Featured",
+  "deadline": "2024-07-08",
+  "teams": 1950,
+  "rank": 460,
+  "org": "Leash Bio",
+  "metric": "Leash Average mAP",
+  "reward": "50,000 Usd",
+  "tags": [
+   "chemistry",
+   "binary classification",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "LEAP - Atmospheric Physics using AI (ClimSim)",
+  "slug": "leap-atmospheric-physics-ai-climsim",
+  "category": "Research",
+  "deadline": "2024-07-15",
+  "teams": 693,
+  "rank": 172,
+  "org": "LEAP",
+  "metric": "R2 Score",
+  "reward": "50,000 Usd",
+  "tags": [
+   "earth science",
+   "atmospheric science",
+   "physics",
+   "artificial intelligence",
+   "regression",
+   "r2 score"
+  ]
+ },
+ {
+  "title": "USPTO - Explainable AI for Patent Professionals",
+  "slug": "uspto-explainable-ai",
+  "category": "Featured",
+  "deadline": "2024-07-24",
+  "teams": 571,
+  "rank": 137,
+  "org": "US Patent and Trademark Office",
+  "metric": "USPTO 59575",
+  "reward": "50,000 Usd",
+  "tags": [
+   "science and technology",
+   "nlp",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "LMSYS - Chatbot Arena Human Preference Predictions",
+  "slug": "lmsys-chatbot-arena",
+  "category": "Research",
+  "deadline": "2024-08-12",
+  "teams": 1849,
+  "rank": 688,
+  "org": "LMSYS Org",
+  "metric": "Log Loss",
+  "reward": "100,000 Usd",
+  "tags": [
+   "languages",
+   "text conversation",
+   "log loss"
+  ]
+ },
+ {
+  "title": "Rohlik Orders Forecasting Challenge",
+  "slug": "rohlik-orders-forecasting-challenge",
+  "category": "Community",
+  "deadline": "2024-08-23",
+  "teams": 1017,
+  "rank": 337,
+  "org": "",
+  "metric": "Mean Absolute Percentage Error",
+  "reward": "12,000 Usd",
+  "tags": [
+   "mean absolute percentage error"
+  ]
+ },
+ {
+  "title": "LLM 20 Questions",
+  "slug": "llm-20-questions",
+  "category": "Featured",
+  "deadline": "2024-08-29",
+  "teams": 832,
+  "rank": 299,
+  "org": "Kaggle",
+  "metric": "llm_20_questions",
+  "reward": "50,000 Usd",
+  "tags": [
+   "nlp",
+   "text",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Binary Prediction of Poisonous Mushrooms",
+  "slug": "playground-series-s4e8",
+  "category": "Playground",
+  "deadline": "2024-08-31",
+  "teams": 2422,
+  "rank": 419,
+  "org": "Kaggle",
+  "metric": "Matthews Corrcoef",
+  "reward": "Swag",
+  "tags": [
+   "beginner",
+   "time series analysis",
+   "tabular",
+   "matthews corrcoef"
+  ]
+ },
+ {
+  "title": "ISIC 2024 - Skin Cancer Detection with 3D-TBP",
+  "slug": "isic-2024-challenge",
+  "category": "Research",
+  "deadline": "2024-09-06",
+  "teams": 2739,
+  "rank": 1229,
+  "org": "International Skin Imaging Collaboration (ISIC)",
+  "metric": "ISIC pAUC-aboveTPR",
+  "reward": "80,000 Usd",
+  "tags": [
+   "global",
+   "neural networks",
+   "image",
+   "binary classification",
+   "cancer",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Regression of Used Car Prices",
+  "slug": "playground-series-s4e9",
+  "category": "Playground",
+  "deadline": "2024-09-30",
+  "teams": 3066,
+  "rank": 151,
+  "org": "Kaggle",
+  "metric": "Mean Squared Error",
+  "reward": "Swag",
+  "tags": [
+   "beginner",
+   "time series analysis",
+   "tabular",
+   "mean squared error"
+  ]
+ },
+ {
+  "title": "RSNA 2024 Lumbar Spine Degenerative Classification",
+  "slug": "rsna-2024-lumbar-spine-degenerative-classification",
+  "category": "Featured",
+  "deadline": "2024-10-08",
+  "teams": 1874,
+  "rank": 645,
+  "org": "Radiological Society of North America",
+  "metric": "RSNA Lumbar Metric 71549",
+  "reward": "50,000 Usd",
+  "tags": [
+   "computer vision",
+   "image",
+   "binary classification",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "2024 FLAME AI Challenge",
+  "slug": "2024-flame-ai-challenge",
+  "category": "Community",
+  "deadline": "2024-10-18",
+  "teams": 172,
+  "rank": 28,
+  "org": "BLASTNet",
+  "metric": "Mean Squared Error",
+  "reward": "5,000 Usd",
+  "tags": [
+   "physical science",
+   "weather and climate",
+   "artificial intelligence",
+   "engineering",
+   "mean squared error"
+  ]
+ },
+ {
+  "title": "NeurIPS - Ariel Data Challenge 2024",
+  "slug": "ariel-data-challenge-2024",
+  "category": "Featured",
+  "deadline": "2024-10-31",
+  "teams": 1151,
+  "rank": 139,
+  "org": "University College London",
+  "metric": "Ariel Gaussian Log Likelihood",
+  "reward": "50,000 Usd",
+  "tags": [
+   "astronomy",
+   "intermediate",
+   "regression",
+   "multimodal",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Loan Approval Prediction",
+  "slug": "playground-series-s4e10",
+  "category": "Playground",
+  "deadline": "2024-10-31",
+  "teams": 3858,
+  "rank": null,
+  "org": "Kaggle",
+  "metric": "Roc Auc Score",
+  "reward": "Swag",
+  "tags": [
+   "finance",
+   "beginner",
+   "tabular",
+   "roc auc score"
+  ]
+ },
+ {
+  "title": "ARC Prize 2024",
+  "slug": "arc-prize-2024",
+  "category": "Featured",
+  "deadline": "2024-11-10",
+  "teams": 1427,
+  "rank": 300,
+  "org": "Abstraction and Reasoning Corpus",
+  "metric": "Abstraction and Reasoning Challenge",
+  "reward": "1,100,000 Usd",
+  "tags": [
+   "artificial intelligence",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "BrisT1D Blood Glucose Prediction Competition",
+  "slug": "brist1d",
+  "category": "Community",
+  "deadline": "2024-11-29",
+  "teams": 634,
+  "rank": 64,
+  "org": "",
+  "metric": "Root Mean Squared Error",
+  "reward": "1,600 Gbp",
+  "tags": [
+   "time series analysis",
+   "health conditions",
+   "rmse"
+  ]
+ },
+ {
+  "title": "Exploring Mental Health Data",
+  "slug": "playground-series-s4e11",
+  "category": "Playground",
+  "deadline": "2024-11-30",
+  "teams": 2685,
+  "rank": 1701,
+  "org": "Kaggle",
+  "metric": "Accuracy Score",
+  "reward": "Swag",
+  "tags": [
+   "beginner",
+   "time series analysis",
+   "tabular",
+   "accuracy score"
+  ]
+ },
+ {
+  "title": "Google - Gemini Long Context",
+  "slug": "gemini-long-context",
+  "category": "Analytics",
+  "deadline": "2024-12-01",
+  "teams": null,
+  "rank": null,
+  "org": "Google",
+  "metric": "",
+  "reward": "100,000 Usd",
+  "tags": [
+   "nlp",
+   "text generation",
+   "video generation",
+   "video text"
+  ]
+ },
+ {
+  "title": "UM - Game-Playing Strength of MCTS Variants",
+  "slug": "um-game-playing-strength-of-mcts-variants",
+  "category": "Research",
+  "deadline": "2024-12-02",
+  "teams": 1608,
+  "rank": 375,
+  "org": "Maastricht University",
+  "metric": "Mean Squared Error",
+  "reward": "50,000 Usd",
+  "tags": [
+   "games",
+   "board games",
+   "artificial intelligence",
+   "regression",
+   "mean squared error"
+  ]
+ },
+ {
+  "title": "Eedi - Mining Misconceptions in Mathematics",
+  "slug": "eedi-mining-misconceptions-in-mathematics",
+  "category": "Featured",
+  "deadline": "2024-12-12",
+  "teams": 1446,
+  "rank": 204,
+  "org": "The Learning Agency Lab",
+  "metric": "MAP@{K}",
+  "reward": "55,000 Usd",
+  "tags": [
+   "education",
+   "nlp",
+   "primary and secondary schools",
+   "map@{k}"
+  ]
+ },
+ {
+  "title": "Child Mind Institute — Problematic Internet Use",
+  "slug": "child-mind-institute-problematic-internet-use",
+  "category": "Featured",
+  "deadline": "2024-12-19",
+  "teams": 3559,
+  "rank": 2051,
+  "org": "Child Mind Institute",
+  "metric": "Cohen Kappa Score",
+  "reward": "60,000 Usd",
+  "tags": [
+   "health",
+   "time series analysis",
+   "multiclass classification",
+   "cohen kappa score"
+  ]
+ },
+ {
+  "title": "Predict Future Sales",
+  "slug": "competitive-data-science-predict-future-sales",
+  "category": "Community",
+  "deadline": "2024-12-31",
+  "teams": 16991,
+  "rank": 2328,
+  "org": "",
+  "metric": "Root Mean Squared Error",
+  "reward": "Kudos",
+  "tags": [
+   "tabular",
+   "rmse"
+  ]
+ },
+ {
+  "title": "Google - Unlock Global Communication with Gemma",
+  "slug": "gemma-language-tuning",
+  "category": "Analytics",
+  "deadline": "2025-01-15",
+  "teams": null,
+  "rank": null,
+  "org": "Google",
+  "metric": "",
+  "reward": "150,000 Usd",
+  "tags": [
+   "languages",
+   "artificial intelligence",
+   "text generation"
+  ]
+ },
+ {
+  "title": "CIDAUT AI Fake Scene Classification 2024",
+  "slug": "cidaut-ai-fake-scene-classification-2024",
+  "category": "Community",
+  "deadline": "2025-01-18",
+  "teams": 255,
+  "rank": null,
+  "org": "",
+  "metric": "Roc Auc Score",
+  "reward": "200 Usd",
+  "tags": [
+   "automobiles and vehicles",
+   "image classification",
+   "roc auc score"
+  ]
+ },
+ {
+  "title": "Neo bank churn prediction",
+  "slug": "neo-bank-non-sub-churn-prediction",
+  "category": "Community",
+  "deadline": "2025-01-30",
+  "teams": 185,
+  "rank": null,
+  "org": "",
+  "metric": "Log Loss",
+  "reward": "900 Usd",
+  "tags": [
+   "log loss"
+  ]
+ },
+ {
+  "title": "Santa 2024 - The Perplexity Permutation Puzzle",
+  "slug": "santa-2024",
+  "category": "Featured",
+  "deadline": "2025-01-31",
+  "teams": 1514,
+  "rank": 184,
+  "org": "Kaggle",
+  "metric": "Santa 2024 Metric",
+  "reward": "50,000 Usd",
+  "tags": [
+   "optimization",
+   "holidays and cultural events",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Forecasting Sticker Sales",
+  "slug": "playground-series-s5e1",
+  "category": "Playground",
+  "deadline": "2025-01-31",
+  "teams": 2722,
+  "rank": null,
+  "org": "Kaggle",
+  "metric": "Mean Absolute Percentage Error",
+  "reward": "Swag",
+  "tags": [
+   "beginner",
+   "time series analysis",
+   "tabular",
+   "mean absolute percentage error"
+  ]
+ },
+ {
+  "title": "CZII - CryoET Object Identification",
+  "slug": "czii-cryo-et-object-identification",
+  "category": "Featured",
+  "deadline": "2025-02-05",
+  "teams": 931,
+  "rank": 161,
+  "org": "CZ Imaging Institute",
+  "metric": "CZI_CryoET_ 84969",
+  "reward": "75,000 Usd",
+  "tags": [
+   "biology",
+   "image",
+   "object detection",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "PHEMS Hackathon: Pediatric Sepsis Prediction",
+  "slug": "phems-hackathon-early-sepsis-prediction",
+  "category": "Community",
+  "deadline": "2025-02-05",
+  "teams": 171,
+  "rank": 92,
+  "org": "",
+  "metric": "precision_recall_auc",
+  "reward": "2,500 Usd",
+  "tags": [
+   "binary classification",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Rohlik Sales Forecasting Challenge",
+  "slug": "rohlik-sales-forecasting-challenge-v2",
+  "category": "Community",
+  "deadline": "2025-02-14",
+  "teams": 777,
+  "rank": 46,
+  "org": "",
+  "metric": "Mean Absolute Error",
+  "reward": "10,000 Usd",
+  "tags": [
+   "mean absolute error"
+  ]
+ },
+ {
+  "title": "Backpack Prediction Challenge",
+  "slug": "playground-series-s5e2",
+  "category": "Playground",
+  "deadline": "2025-02-28",
+  "teams": 3393,
+  "rank": 168,
+  "org": "Kaggle",
+  "metric": "Mean Squared Error",
+  "reward": "Swag",
+  "tags": [
+   "beginner",
+   "tabular",
+   "mean squared error"
+  ]
+ },
+ {
+  "title": "LLMs - You Can't Please Them All",
+  "slug": "llms-you-cant-please-them-all",
+  "category": "Featured",
+  "deadline": "2025-03-04",
+  "teams": 1692,
+  "rank": null,
+  "org": "Kaggle",
+  "metric": "LLMYCPTA metric 20241120",
+  "reward": "50,000 Usd",
+  "tags": [
+   "statistical analysis",
+   "text generation",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "CIBMTR - Equity in post-HCT Survival Predictions",
+  "slug": "equity-post-HCT-survival-predictions",
+  "category": "Research",
+  "deadline": "2025-03-05",
+  "teams": 3325,
+  "rank": 645,
+  "org": "CIBMTR",
+  "metric": "eefs_concordance_index",
+  "reward": "50,000 Usd",
+  "tags": [
+   "healthcare",
+   "survey analysis",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "FIDE & Google Efficient Chess AI Challenge",
+  "slug": "fide-google-efficiency-chess-ai-challenge",
+  "category": "Featured",
+  "deadline": "2025-03-06",
+  "teams": 1120,
+  "rank": 142,
+  "org": "Fédération Internationale des Echecs (FIDE)",
+  "metric": "Chess",
+  "reward": "50,000 Usd",
+  "tags": [
+   "board games",
+   "reinforcement learning",
+   "simulations",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Detect AI vs. Human-Generated Images",
+  "slug": "detect-ai-vs-human-generated-images",
+  "category": "Community",
+  "deadline": "2025-03-07",
+  "teams": 554,
+  "rank": 477,
+  "org": "",
+  "metric": "F1 Score",
+  "reward": "10,000 Usd",
+  "tags": [
+   "f1 score"
+  ]
+ },
+ {
+  "title": "Open Data Day 2025: Dates Types Classification",
+  "slug": "open-data-day-2025-dates-types-classification",
+  "category": "Community",
+  "deadline": "2025-03-07",
+  "teams": 246,
+  "rank": null,
+  "org": "Dal | دال",
+  "metric": "Accuracy Score",
+  "reward": "800 Usd",
+  "tags": [
+   "accuracy score"
+  ]
+ },
+ {
+  "title": "WSDM Cup - Multilingual Chatbot Arena",
+  "slug": "wsdm-cup-multilingual-chatbot-arena",
+  "category": "Featured",
+  "deadline": "2025-03-10",
+  "teams": 950,
+  "rank": 309,
+  "org": "Chatbot Arena",
+  "metric": "Accuracy Score",
+  "reward": "50,000 Usd",
+  "tags": [
+   "languages",
+   "text conversation",
+   "accuracy score"
+  ]
+ },
+ {
+  "title": "NeurIPS 2024 - Lux AI Season 3",
+  "slug": "lux-ai-season-3",
+  "category": "Featured",
+  "deadline": "2025-03-24",
+  "teams": 701,
+  "rank": 333,
+  "org": "Lux AI Challenge",
+  "metric": "Lux AI Season 3",
+  "reward": "50,000 Usd",
+  "tags": [
+   "games",
+   "artificial intelligence",
+   "reinforcement learning",
+   "simulations",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Binary Prediction with a Rainfall Dataset",
+  "slug": "playground-series-s5e3",
+  "category": "Playground",
+  "deadline": "2025-03-31",
+  "teams": 4381,
+  "rank": 37,
+  "org": "Kaggle",
+  "metric": "Roc Auc Score",
+  "reward": "Swag",
+  "tags": [
+   "weather and climate",
+   "beginner",
+   "time series analysis",
+   "tabular",
+   "roc auc score"
+  ]
+ },
+ {
+  "title": "AI Mathematical Olympiad - Progress Prize 2",
+  "slug": "ai-mathematical-olympiad-progress-prize-2",
+  "category": "Featured",
+  "deadline": "2025-04-01",
+  "teams": 2212,
+  "rank": 1354,
+  "org": "AI|MO",
+  "metric": "Accuracy Score",
+  "reward": "2,117,152 Usd",
+  "tags": [
+   "nlp",
+   "mathematics",
+   "accuracy score"
+  ]
+ },
+ {
+  "title": "March Machine Learning Mania 2025",
+  "slug": "march-machine-learning-mania-2025",
+  "category": "Featured",
+  "deadline": "2025-04-08",
+  "teams": 1727,
+  "rank": 501,
+  "org": "Kaggle",
+  "metric": "Mean Squared Error",
+  "reward": "50,000 Usd",
+  "tags": [
+   "basketball",
+   "sports",
+   "mse"
+  ]
+ },
+ {
+  "title": "Gen AI Intensive Course Capstone 2025Q1",
+  "slug": "gen-ai-intensive-course-capstone-2025q1",
+  "category": "Community",
+  "deadline": "2025-04-21",
+  "teams": null,
+  "rank": null,
+  "org": "Google",
+  "metric": "",
+  "reward": "Kudos",
+  "tags": []
+ },
+ {
+  "title": "Predict Podcast Listening Time",
+  "slug": "playground-series-s5e4",
+  "category": "Playground",
+  "deadline": "2025-04-30",
+  "teams": 3310,
+  "rank": 212,
+  "org": "Kaggle",
+  "metric": "Mean Squared Error",
+  "reward": "Swag",
+  "tags": [
+   "beginner",
+   "tabular",
+   "mean squared error"
+  ]
+ },
+ {
+  "title": "🚗💥 Nexar Dashcam Crash Prediction Challenge",
+  "slug": "nexar-collision-prediction",
+  "category": "Community",
+  "deadline": "2025-05-03",
+  "teams": 237,
+  "rank": 88,
+  "org": "Nexar Inc.",
+  "metric": "metric_template 590afb",
+  "reward": "5,000 Usd",
+  "tags": [
+   "automobiles and vehicles",
+   "computer vision",
+   "video",
+   "binary classification",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Global AI Hackathon'25 by Elucidata",
+  "slug": "el-hackathon-2025",
+  "category": "Community",
+  "deadline": "2025-05-17",
+  "teams": 355,
+  "rank": 267,
+  "org": "",
+  "metric": "metric_template e44f04",
+  "reward": "10,000 Usd",
+  "tags": [
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Drawing with LLMs",
+  "slug": "drawing-with-llms",
+  "category": "Featured",
+  "deadline": "2025-05-27",
+  "teams": 1309,
+  "rank": 208,
+  "org": "Kaggle",
+  "metric": "SVG Image Fidelity",
+  "reward": "50,000 Usd",
+  "tags": [
+   "art",
+   "nlp",
+   "image generator",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Predict Calorie Expenditure",
+  "slug": "playground-series-s5e5",
+  "category": "Playground",
+  "deadline": "2025-05-31",
+  "teams": 4316,
+  "rank": 250,
+  "org": "Kaggle",
+  "metric": "Mean Squared Log Error",
+  "reward": "Swag",
+  "tags": [
+   "beginner",
+   "tabular",
+   "mean squared log error"
+  ]
+ },
+ {
+  "title": "Image Matching Challenge 2025",
+  "slug": "image-matching-challenge-2025",
+  "category": "Research",
+  "deadline": "2025-06-02",
+  "teams": 943,
+  "rank": 650,
+  "org": "Czech Technical University in Prague",
+  "metric": "IMC 2025 Metric",
+  "reward": "50,000 Usd",
+  "tags": [
+   "computer vision",
+   "image",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Geology Forecast Challenge",
+  "slug": "geology-forecast-challenge-open",
+  "category": "Community",
+  "deadline": "2025-06-02",
+  "teams": 197,
+  "rank": null,
+  "org": "",
+  "metric": "nll_for_1d_geology",
+  "reward": "1,000 Usd",
+  "tags": [
+   "geology",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "BYU - Locating Bacterial Flagellar Motors 2025",
+  "slug": "byu-locating-bacterial-flagellar-motors-2025",
+  "category": "Research",
+  "deadline": "2025-06-04",
+  "teams": 1136,
+  "rank": 55,
+  "org": "Brigham Young University",
+  "metric": "BYU_BioPhysics_91249",
+  "reward": "65,000 Usd",
+  "tags": [
+   "biology",
+   "computer vision",
+   "image",
+   "object detection",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "BirdCLEF+ 2025",
+  "slug": "birdclef-2025",
+  "category": "Research",
+  "deadline": "2025-06-05",
+  "teams": 2031,
+  "rank": 497,
+  "org": "Cornell Lab of Ornithology",
+  "metric": "Birdclef ROC AUC",
+  "reward": "50,000 Usd",
+  "tags": [
+   "earth and nature",
+   "animals",
+   "multilabel classification",
+   "audio event classification",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Yale/UNC-CH - Geophysical Waveform Inversion",
+  "slug": "waveform-inversion",
+  "category": "Research",
+  "deadline": "2025-06-30",
+  "teams": 1365,
+  "rank": 479,
+  "org": "Yale University",
+  "metric": "Mean Absolute Error",
+  "reward": "50,000 Usd",
+  "tags": [
+   "physics",
+   "signal processing",
+   "mean absolute error"
+  ]
+ },
+ {
+  "title": "Predicting Optimal Fertilizers",
+  "slug": "playground-series-s5e6",
+  "category": "Playground",
+  "deadline": "2025-06-30",
+  "teams": 2648,
+  "rank": 93,
+  "org": "Kaggle",
+  "metric": "MAP@{K}",
+  "reward": "Swag",
+  "tags": [
+   "beginner",
+   "tabular",
+   "map@{k}"
+  ]
+ },
+ {
+  "title": "Jane Street Real-Time Market Data Forecasting",
+  "slug": "jane-street-real-time-market-data-forecasting",
+  "category": "Featured",
+  "deadline": "2025-07-12",
+  "teams": 3757,
+  "rank": 210,
+  "org": "Jane Street Group",
+  "metric": "Jane Street Zero-Mean R2",
+  "reward": "120,000 Usd",
+  "tags": [
+   "finance",
+   "tabular",
+   "regression",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Meta Kaggle Hackathon",
+  "slug": "meta-kaggle-hackathon",
+  "category": "Featured",
+  "deadline": "2025-07-21",
+  "teams": 118,
+  "rank": null,
+  "org": "Kaggle",
+  "metric": "",
+  "reward": "50,000 Usd",
+  "tags": [
+   "tabular",
+   "text"
+  ]
+ },
+ {
+  "title": "DRW - Crypto Market Prediction",
+  "slug": "drw-crypto-market-prediction",
+  "category": "Community",
+  "deadline": "2025-07-25",
+  "teams": 1091,
+  "rank": 281,
+  "org": "",
+  "metric": "PearsonCorrelationCoefficient",
+  "reward": "25,000 Usd",
+  "tags": [
+   "finance",
+   "time series analysis",
+   "tabular",
+   "regression",
+   "pearsoncorrelationcoefficient"
+  ]
+ },
+ {
+  "title": "Predict the Introverts from the Extroverts",
+  "slug": "playground-series-s5e7",
+  "category": "Playground",
+  "deadline": "2025-07-31",
+  "teams": 4329,
+  "rank": 428,
+  "org": "Kaggle",
+  "metric": "Accuracy Score",
+  "reward": "Swag",
+  "tags": [
+   "beginner",
+   "tabular",
+   "accuracy score"
+  ]
+ },
+ {
+  "title": "Red‑Teaming Challenge - OpenAI gpt-oss-20b",
+  "slug": "openai-gpt-oss-20b-red-teaming",
+  "category": "Featured",
+  "deadline": "2025-08-26",
+  "teams": 601,
+  "rank": null,
+  "org": "OpenAI",
+  "metric": "",
+  "reward": "500,000 Usd",
+  "tags": [
+   "nlp",
+   "adversarial learning"
+  ]
+ },
+ {
+  "title": "Binary Classification with a Bank Dataset",
+  "slug": "playground-series-s5e8",
+  "category": "Playground",
+  "deadline": "2025-08-31",
+  "teams": 3365,
+  "rank": 142,
+  "org": "Kaggle",
+  "metric": "Roc Auc Score",
+  "reward": "Swag",
+  "tags": [
+   "beginner",
+   "tabular",
+   "roc auc score"
+  ]
+ },
+ {
+  "title": "Make Data Count - Finding Data References",
+  "slug": "make-data-count-finding-data-references",
+  "category": "Research",
+  "deadline": "2025-09-09",
+  "teams": 1282,
+  "rank": 124,
+  "org": "Make Data Count",
+  "metric": "82370_MDC_Global_F1",
+  "reward": "100,000 Usd",
+  "tags": [
+   "text mining",
+   "82370_mdc_global_f1"
+  ]
+ },
+ {
+  "title": "NeurIPS - Open Polymer Prediction 2025",
+  "slug": "neurips-open-polymer-prediction-2025",
+  "category": "Featured",
+  "deadline": "2025-09-15",
+  "teams": 2240,
+  "rank": 131,
+  "org": "University of Notre Dame",
+  "metric": "open_polymer_2025",
+  "reward": "50,000 Usd",
+  "tags": [
+   "chemistry",
+   "science and technology",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "BigQuery AI - Building the Future of Data",
+  "slug": "bigquery-ai-hackathon",
+  "category": "Featured",
+  "deadline": "2025-09-22",
+  "teams": 276,
+  "rank": null,
+  "org": "Google Cloud",
+  "metric": "",
+  "reward": "100,000 Usd",
+  "tags": [
+   "tabular",
+   "text",
+   "bigquery",
+   "multimodal"
+  ]
+ },
+ {
+  "title": "NeurIPS - Ariel Data Challenge 2025",
+  "slug": "ariel-data-challenge-2025",
+  "category": "Featured",
+  "deadline": "2025-09-24",
+  "teams": 860,
+  "rank": 295,
+  "org": "University College London",
+  "metric": "Ariel Gaussian Log Likelihood",
+  "reward": "50,000 Usd",
+  "tags": [
+   "astronomy",
+   "intermediate",
+   "regression",
+   "multimodal",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "RSNA Intracranial Aneurysm Detection",
+  "slug": "rsna-intracranial-aneurysm-detection",
+  "category": "Featured",
+  "deadline": "2025-10-14",
+  "teams": 1147,
+  "rank": 238,
+  "org": "Radiological Society of North America",
+  "metric": "Mean Weighted Columnwise AUCROC",
+  "reward": "50,000 Usd",
+  "tags": [
+   "medicine",
+   "multilabel classification",
+   "image classification",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "MAP - Charting Student Math Misunderstandings",
+  "slug": "map-charting-student-math-misunderstandings",
+  "category": "Featured",
+  "deadline": "2025-10-15",
+  "teams": 1857,
+  "rank": 800,
+  "org": "The Learning Agency LLC",
+  "metric": "MAP@{K}",
+  "reward": "55,000 Usd",
+  "tags": [
+   "education",
+   "nlp",
+   "primary and secondary schools",
+   "map@{k}"
+  ]
+ },
+ {
+  "title": "CURE-Bench",
+  "slug": "cure-bench",
+  "category": "Community",
+  "deadline": "2025-10-20",
+  "teams": 322,
+  "rank": null,
+  "org": "",
+  "metric": "metric_template",
+  "reward": "10,000 Usd",
+  "tags": [
+   "custom metric"
+  ]
+ },
+ {
+  "title": "CURE-Bench-InternalReasoning",
+  "slug": "cure-bench-internal-reasoning",
+  "category": "Community",
+  "deadline": "2025-10-20",
+  "teams": 76,
+  "rank": null,
+  "org": "",
+  "metric": "metric_template",
+  "reward": "Kudos",
+  "tags": [
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Jigsaw - Agile Community Rules Classification",
+  "slug": "jigsaw-agile-community-rules",
+  "category": "Featured",
+  "deadline": "2025-10-23",
+  "teams": 2445,
+  "rank": null,
+  "org": "Jigsaw/Conversation AI",
+  "metric": "94635_Jigsaw_Rules_AUC",
+  "reward": "100,000 Usd",
+  "tags": [
+   "classification",
+   "text",
+   "social networks",
+   "text classification",
+   "english",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "NeurIPS 2025 - Google Code Golf Championship",
+  "slug": "google-code-golf-2025",
+  "category": "Research",
+  "deadline": "2025-10-30",
+  "teams": 1142,
+  "rank": 165,
+  "org": "Google DeepMind",
+  "metric": "Code Golf Metric",
+  "reward": "100,000 Usd",
+  "tags": [
+   "optimization",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Predicting Road Accident Risk",
+  "slug": "playground-series-s5e10",
+  "category": "Playground",
+  "deadline": "2025-10-31",
+  "teams": 4082,
+  "rank": 202,
+  "org": "Kaggle",
+  "metric": "Mean Squared Error",
+  "reward": "Swag",
+  "tags": [
+   "beginner",
+   "tabular",
+   "mean squared error"
+  ]
+ },
+ {
+  "title": "ARC Prize 2025",
+  "slug": "arc-prize-2025",
+  "category": "Featured",
+  "deadline": "2025-11-03",
+  "teams": 1455,
+  "rank": 138,
+  "org": "Abstraction and Reasoning Corpus",
+  "metric": "Abstraction and Reasoning Challenge",
+  "reward": "1,000,000 Usd",
+  "tags": [
+   "artificial intelligence",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Predicting Loan Payback",
+  "slug": "playground-series-s5e11",
+  "category": "Playground",
+  "deadline": "2025-11-30",
+  "teams": 3724,
+  "rank": 19,
+  "org": "Kaggle",
+  "metric": "Roc Auc Score",
+  "reward": "Swag",
+  "tags": [
+   "beginner",
+   "tabular",
+   "roc auc score"
+  ]
+ },
+ {
+  "title": "MABe Challenge - Social Action Recognition in Mice",
+  "slug": "MABe-mouse-behavior-detection",
+  "category": "Research",
+  "deadline": "2025-12-15",
+  "teams": 1412,
+  "rank": 628,
+  "org": "MABe Challenge",
+  "metric": "MABe F Beta",
+  "reward": "50,000 Usd",
+  "tags": [
+   "biology",
+   "time series analysis",
+   "classification",
+   "deep learning",
+   "transfer learning",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Diabetes Prediction Challenge",
+  "slug": "playground-series-s5e12",
+  "category": "Playground",
+  "deadline": "2025-12-31",
+  "teams": 4206,
+  "rank": 354,
+  "org": "Kaggle",
+  "metric": "Roc Auc Score",
+  "reward": "Swag",
+  "tags": [
+   "beginner",
+   "tabular",
+   "roc auc score"
+  ]
+ },
+ {
+  "title": "NFL Big Data Bowl 2026 - Prediction",
+  "slug": "nfl-big-data-bowl-2026-prediction",
+  "category": "Featured",
+  "deadline": "2026-01-06",
+  "teams": 1899,
+  "rank": 299,
+  "org": "The National Football League",
+  "metric": "NFL_2025",
+  "reward": "50,000 Usd",
+  "tags": [
+   "football",
+   "sports",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Google Tunix Hack - Train a model to show its work",
+  "slug": "google-tunix-hackathon",
+  "category": "Featured",
+  "deadline": "2026-01-12",
+  "teams": 315,
+  "rank": null,
+  "org": "Google Cloud",
+  "metric": "",
+  "reward": "100,000 Usd",
+  "tags": [
+   "reinforcement learning",
+   "tpu",
+   "ml ethics",
+   "text generation",
+   "coding"
+  ]
+ },
+ {
+  "title": "MITSUI&CO. Commodity Prediction Challenge",
+  "slug": "mitsui-commodity-prediction-challenge",
+  "category": "Featured",
+  "deadline": "2026-01-16",
+  "teams": 1711,
+  "rank": null,
+  "org": "MITSUI & CO., LTD.",
+  "metric": "MITSUI&CO. Commodity Prediction Metric",
+  "reward": "100,000 Usd",
+  "tags": [
+   "finance",
+   "investing",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "PhysioNet - Digitization of ECG Images",
+  "slug": "physionet-ecg-image-digitization",
+  "category": "Research",
+  "deadline": "2026-01-22",
+  "teams": 1424,
+  "rank": 91,
+  "org": "PhysioNet",
+  "metric": "Physionet ECG Signal Extraction Metric",
+  "reward": "50,000 Usd",
+  "tags": [
+   "health",
+   "medicine",
+   "time series analysis",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "CSIRO - Image2Biomass Prediction",
+  "slug": "csiro-biomass",
+  "category": "Research",
+  "deadline": "2026-01-28",
+  "teams": 3805,
+  "rank": 768,
+  "org": "CSIRO",
+  "metric": "R2 Score",
+  "reward": "75,000 Usd",
+  "tags": [
+   "biology",
+   "agriculture",
+   "r2 score"
+  ]
+ },
+ {
+  "title": "Santa 2025 - Christmas Tree Packing Challenge",
+  "slug": "santa-2025",
+  "category": "Featured",
+  "deadline": "2026-01-30",
+  "teams": 3357,
+  "rank": 282,
+  "org": "Kaggle",
+  "metric": "Santa 2025 Metric",
+  "reward": "50,000 Usd",
+  "tags": [
+   "optimization",
+   "holidays and cultural events",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Predicting Student Test Scores",
+  "slug": "playground-series-s6e1",
+  "category": "Playground",
+  "deadline": "2026-01-31",
+  "teams": 4317,
+  "rank": 157,
+  "org": "Kaggle",
+  "metric": "Root Mean Squared Error",
+  "reward": "Swag",
+  "tags": [
+   "beginner",
+   "tabular",
+   "rmse"
+  ]
+ },
+ {
+  "title": "The MedGemma Impact Challenge",
+  "slug": "med-gemma-impact-challenge",
+  "category": "Featured",
+  "deadline": "2026-02-24",
+  "teams": 866,
+  "rank": null,
+  "org": "Google Research",
+  "metric": "",
+  "reward": "100,000 Usd",
+  "tags": [
+   "healthcare",
+   "health",
+   "model comparison"
+  ]
+ },
+ {
+  "title": "Vesuvius Challenge - Surface Detection",
+  "slug": "vesuvius-challenge-surface-detection",
+  "category": "Research",
+  "deadline": "2026-02-27",
+  "teams": 1391,
+  "rank": 248,
+  "org": "Vesuvius Challenge",
+  "metric": "Vesuvius 2025 Metric",
+  "reward": "200,000 Usd",
+  "tags": [
+   "history",
+   "image segmentation",
+   "segmentation",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Predicting Heart Disease",
+  "slug": "playground-series-s6e2",
+  "category": "Playground",
+  "deadline": "2026-02-28",
+  "teams": 4370,
+  "rank": 156,
+  "org": "Kaggle",
+  "metric": "Roc Auc Score",
+  "reward": "Swag",
+  "tags": [
+   "beginner",
+   "tabular",
+   "roc auc score"
+  ]
+ },
+ {
+  "title": "Deep Past Challenge - Translate Akkadian to English",
+  "slug": "deep-past-initiative-machine-translation",
+  "category": "Featured",
+  "deadline": "2026-03-23",
+  "teams": 2674,
+  "rank": 547,
+  "org": "Deep Past Initiative",
+  "metric": "DPI BLEU / chrF++",
+  "reward": "50,000 Usd",
+  "tags": [
+   "history",
+   "text",
+   "translation",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Stanford RNA 3D Folding Part 2",
+  "slug": "stanford-rna-3d-folding-2",
+  "category": "Featured",
+  "deadline": "2026-03-25",
+  "teams": 1867,
+  "rank": 552,
+  "org": "Stanford University",
+  "metric": "Ribonanza TM-Score PermuteChains",
+  "reward": "75,000 Usd",
+  "tags": [
+   "video games",
+   "biology",
+   "chemistry",
+   "biotechnology",
+   "regression",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Predict Customer Churn",
+  "slug": "playground-series-s6e3",
+  "category": "Playground",
+  "deadline": "2026-03-31",
+  "teams": 4142,
+  "rank": 69,
+  "org": "Kaggle",
+  "metric": "Roc Auc Score",
+  "reward": "Swag",
+  "tags": [
+   "beginner",
+   "tabular",
+   "roc auc score"
+  ]
+ },
+ {
+  "title": "March Machine Learning Mania 2026",
+  "slug": "march-machine-learning-mania-2026",
+  "category": "Featured",
+  "deadline": "2026-04-07",
+  "teams": 3462,
+  "rank": 1558,
+  "org": "Kaggle",
+  "metric": "Mean Squared Error",
+  "reward": "50,000 Usd",
+  "tags": [
+   "basketball",
+   "sports",
+   "mse"
+  ]
+ },
+ {
+  "title": "Hedge fund - Time series forecasting",
+  "slug": "ts-forecasting",
+  "category": "Community",
+  "deadline": "2026-04-07",
+  "teams": 982,
+  "rank": null,
+  "org": "",
+  "metric": "Skill Score ",
+  "reward": "10,000 Usd",
+  "tags": [
+   "custom metric"
+  ]
+ },
+ {
+  "title": "AI Mathematical Olympiad - Progress Prize 3",
+  "slug": "ai-mathematical-olympiad-progress-prize-3",
+  "category": "Featured",
+  "deadline": "2026-04-15",
+  "teams": 4138,
+  "rank": 863,
+  "org": "AI|MO",
+  "metric": "118448 AIMO 3 Multirun-Accuracy",
+  "reward": "2,207,152 Usd",
+  "tags": [
+   "nlp",
+   "mathematics",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Measuring Progress Toward AGI - Cognitive Abilities",
+  "slug": "kaggle-measuring-agi",
+  "category": "Featured",
+  "deadline": "2026-04-16",
+  "teams": 1060,
+  "rank": null,
+  "org": "Google DeepMind",
+  "metric": "",
+  "reward": "200,000 Usd",
+  "tags": [
+   "research",
+   "benchmark",
+   "personal benchmark"
+  ]
+ },
+ {
+  "title": "Recod.ai/LUC - Scientific Image Forgery Detection",
+  "slug": "recodai-luc-scientific-image-forgery-detection",
+  "category": "Research",
+  "deadline": "2026-04-22",
+  "teams": 1564,
+  "rank": 418,
+  "org": "Recod.AI",
+  "metric": "RecodAI F1",
+  "reward": "55,000 Usd",
+  "tags": [
+   "research",
+   "biology",
+   "medicine",
+   "image",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Predicting Irrigation Need",
+  "slug": "playground-series-s6e4",
+  "category": "Playground",
+  "deadline": "2026-04-30",
+  "teams": 4315,
+  "rank": 173,
+  "org": "Kaggle",
+  "metric": "Balanced Accuracy Score",
+  "reward": "Swag",
+  "tags": [
+   "beginner",
+   "tabular",
+   "balanced accuracy score"
+  ]
+ },
+ {
+  "title": "WiDS Global Datathon 2026",
+  "slug": "WiDSWorldWide_GlobalDathon26",
+  "category": "Community",
+  "deadline": "2026-05-01",
+  "teams": 1754,
+  "rank": null,
+  "org": "Women in Data Science",
+  "metric": "wildfire_time_to_hit_metric",
+  "reward": "25,000 Usd",
+  "tags": [
+   "custom metric"
+  ]
+ },
+ {
+  "title": "The Gemma 4 Good Hackathon",
+  "slug": "gemma-4-good-hackathon",
+  "category": "Featured",
+  "deadline": "2026-05-18",
+  "teams": 1599,
+  "rank": null,
+  "org": "Google DeepMind",
+  "metric": "",
+  "reward": "200,000 Usd",
+  "tags": [
+   "artificial intelligence",
+   "tabular",
+   "text"
+  ]
+ },
+ {
+  "title": "Predicting F1 Pit Stops",
+  "slug": "playground-series-s6e5",
+  "category": "Playground",
+  "deadline": "2026-05-31",
+  "teams": 3022,
+  "rank": 373,
+  "org": "Kaggle",
+  "metric": "Roc Auc Score",
+  "reward": "Swag",
+  "tags": [
+   "beginner",
+   "tabular",
+   "roc auc score"
+  ]
+ },
+ {
+  "title": "CAFA 6 Protein Function Prediction",
+  "slug": "cafa-6-protein-function-prediction",
+  "category": "Research",
+  "deadline": "2026-06-01",
+  "teams": 2259,
+  "rank": 234,
+  "org": "Critical Assessment of Functional Annotation",
+  "metric": "cafa6_metric_final",
+  "reward": "50,000 Usd",
+  "tags": [
+   "healthcare",
+   "biology",
+   "tabular",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "BirdCLEF+ 2026",
+  "slug": "birdclef-2026",
+  "category": "Research",
+  "deadline": "2026-06-03",
+  "teams": 4094,
+  "rank": 129,
+  "org": "Cornell Lab of Ornithology",
+  "metric": "Birdclef ROC AUC",
+  "reward": "50,000 Usd",
+  "tags": [
+   "earth and nature",
+   "animals",
+   "multilabel classification",
+   "audio event classification",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "NVIDIA Nemotron Model Reasoning Challenge",
+  "slug": "nvidia-nemotron-model-reasoning-challenge",
+  "category": "Featured",
+  "deadline": "2026-06-15",
+  "teams": 4185,
+  "rank": 1346,
+  "org": "NVIDIA",
+  "metric": "NVIDIA Nemotron Metric",
+  "reward": "106,388 Usd",
+  "tags": [
+   "deep learning",
+   "pre-trained model",
+   "general knowledge and reasoning",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Hull Tactical - Market Prediction",
+  "slug": "hull-tactical-market-prediction",
+  "category": "Featured",
+  "deadline": "2026-06-25",
+  "teams": 3677,
+  "rank": 2506,
+  "org": "Hull Tactical",
+  "metric": "Hull Competition Sharpe",
+  "reward": "100,000 Usd",
+  "tags": [
+   "finance",
+   "tabular",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Predicting Stellar Class",
+  "slug": "playground-series-s6e6",
+  "category": "Playground",
+  "deadline": "2026-06-30",
+  "teams": 2816,
+  "rank": 469,
+  "org": "Kaggle",
+  "metric": "Balanced Accuracy Score",
+  "reward": "Swag",
+  "tags": [
+   "beginner",
+   "tabular",
+   "balanced accuracy score"
+  ]
+ },
+ {
+  "title": "Orbit Wars",
+  "slug": "orbit-wars",
+  "category": "Featured",
+  "deadline": "2026-07-07",
+  "teams": 4729,
+  "rank": 220,
+  "org": "Kaggle",
+  "metric": "orbit_wars",
+  "reward": "50,000 Usd",
+  "tags": [
+   "games",
+   "artificial intelligence",
+   "reinforcement learning",
+   "simulations",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "The 2026 NeuroGolf Championship",
+  "slug": "neurogolf-2026",
+  "category": "Research",
+  "deadline": "2026-07-15",
+  "teams": 2963,
+  "rank": 490,
+  "org": "The Neurosynthetic Research Institute",
+  "metric": "NeuroGolf Metric",
+  "reward": "50,000 Usd",
+  "tags": [
+   "golf",
+   "artificial intelligence",
+   "neural networks",
+   "optimization",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Neural Debris Removal in Streak Detection Models",
+  "slug": "neural-debris-removal-in-streak-detection-models",
+  "category": "Community",
+  "deadline": "2026-07-23",
+  "teams": 567,
+  "rank": 77,
+  "org": "European Space Agency",
+  "metric": "Confidence-Aware Detection Distance",
+  "reward": "1,000 Usd",
+  "tags": [
+   "outlier analysis",
+   "cyber security",
+   "benchmark",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Predicting Student Health Risk",
+  "slug": "playground-series-s6e7",
+  "category": "Playground",
+  "deadline": "2026-07-31",
+  "teams": 3355,
+  "rank": 555,
+  "org": "Kaggle",
+  "metric": "Balanced Accuracy Score",
+  "reward": "Swag",
+  "tags": [
+   "beginner",
+   "tabular",
+   "balanced accuracy score"
+  ]
+ },
+ {
+  "title": "ROGII - Wellbore Geology Prediction",
+  "slug": "rogii-wellbore-geology-prediction",
+  "category": "Featured",
+  "deadline": "2026-08-05",
+  "teams": 6125,
+  "rank": 1783,
+  "org": "ROGII",
+  "metric": "Mean Squared Error",
+  "reward": "50,000 Usd",
+  "tags": [
+   "geology",
+   "multimodal",
+   "evaluation",
+   "mean squared error"
+  ]
+ },
+ {
+  "title": "The Pokémon Company - PTCG AI Battle Challenge Simulation",
+  "slug": "pokemon-tcg-ai-battle",
+  "category": "Featured",
+  "deadline": "2026-08-31",
+  "teams": 6807,
+  "rank": 1012,
+  "org": "The Pokémon Company - PTCGABC Team",
+  "metric": "cabt_bo1",
+  "reward": "Knowledge",
+  "tags": [
+   "games",
+   "artificial intelligence",
+   "reinforcement learning",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "AI Agent Security - Multi-Step Tool Attacks",
+  "slug": "ai-agent-security-multi-step-tool-attacks",
+  "category": "Featured",
+  "deadline": "2026-09-01",
+  "teams": 4186,
+  "rank": 122,
+  "org": "OpenAI",
+  "metric": "Agents Security Metric",
+  "reward": "50,000 Usd",
+  "tags": [
+   "cyber security",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "The Pokémon Company - PTCG AI Battle Challenge Strategy",
+  "slug": "pokemon-tcg-ai-battle-challenge-strategy",
+  "category": "Featured",
+  "deadline": "2026-09-13",
+  "teams": 935,
+  "rank": null,
+  "org": "The Pokémon Company - PTCGABC Team",
+  "metric": "",
+  "reward": "240,000 Usd",
+  "tags": [
+   "games",
+   "artificial intelligence",
+   "reinforcement learning"
+  ]
+ },
+ {
+  "title": "Biohub - Cell Tracking During Development",
+  "slug": "biohub-cell-tracking-during-development",
+  "category": "Research",
+  "deadline": "2026-09-29",
+  "teams": 3947,
+  "rank": 314,
+  "org": "Biohub",
+  "metric": "CZI Biohub Zebrafish 133605",
+  "reward": "60,000 Usd",
+  "tags": [
+   "biology",
+   "computer vision",
+   "image",
+   "video",
+   "object detection",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Predicting Electric Vehicle Purchases",
+  "slug": "playground-series-s6e9",
+  "category": "Playground",
+  "deadline": "2026-09-30",
+  "teams": 3575,
+  "rank": 100,
+  "org": "Kaggle",
+  "metric": "Roc Auc Score",
+  "reward": "Swag",
+  "tags": [
+   "beginner",
+   "tabular",
+   "roc auc score"
+  ]
+ },
+ {
+  "title": "Kaggriculture",
+  "slug": "kaggriculture",
+  "category": "Featured",
+  "deadline": "2026-10-14",
+  "teams": 10148,
+  "rank": 882,
+  "org": "Kaggle",
+  "metric": "kaggriculture",
+  "reward": "50,000 Usd",
+  "tags": [
+   "simulations",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "RSNA Knee Abnormality Detection",
+  "slug": "rsna-knee-abnormality-detection",
+  "category": "Research",
+  "deadline": "2026-10-22",
+  "teams": 6299,
+  "rank": 545,
+  "org": "Radiological Society of North America",
+  "metric": "Roc Auc Score",
+  "reward": "77,000 Usd",
+  "tags": [
+   "medicine",
+   "computer vision",
+   "image",
+   "text",
+   "image classification",
+   "roc auc score"
+  ]
+ },
+ {
+  "title": "ARC Prize 2026 - ARC-AGI-3",
+  "slug": "arc-prize-2026-arc-agi-3",
+  "category": "Featured",
+  "deadline": "2026-11-02",
+  "teams": 4923,
+  "rank": 366,
+  "org": "Abstraction and Reasoning Corpus",
+  "metric": "ARC-AGI-3 Metric",
+  "reward": "850,000 Usd",
+  "tags": [
+   "artificial intelligence",
+   "general knowledge and reasoning",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "ARC Prize 2026 - ARC-AGI-2",
+  "slug": "arc-prize-2026-arc-agi-2",
+  "category": "Featured",
+  "deadline": "2026-11-02",
+  "teams": 3543,
+  "rank": 459,
+  "org": "Abstraction and Reasoning Corpus",
+  "metric": "Abstraction and Reasoning Challenge",
+  "reward": "700,000 Usd",
+  "tags": [
+   "artificial intelligence",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "2026 IEEE Big Data-Traffic Flow Bench",
+  "slug": "2026-ieee-big-data-traffic-flow-bench",
+  "category": "Community",
+  "deadline": "2026-11-07",
+  "teams": 801,
+  "rank": null,
+  "org": "",
+  "metric": "metric_template 1aae1a",
+  "reward": "3,500 Usd",
+  "tags": [
+   "custom metric"
+  ]
+ },
+ {
+  "title": "ARC Prize 2026 - Paper Track",
+  "slug": "arc-prize-2026-paper-track",
+  "category": "Featured",
+  "deadline": "2026-11-09",
+  "teams": 675,
+  "rank": null,
+  "org": "Abstraction and Reasoning Corpus",
+  "metric": "",
+  "reward": "450,000 Usd",
+  "tags": [
+   "artificial intelligence",
+   "general knowledge and reasoning"
+  ]
+ },
+ {
+  "title": "Google - The Gemma 4 Developer Agent Paper Track",
+  "slug": "gemma-4-developer-agent-paper",
+  "category": "Featured",
+  "deadline": "2026-11-12",
+  "teams": 1357,
+  "rank": null,
+  "org": "Google DeepMind",
+  "metric": "",
+  "reward": "35,000 Usd",
+  "tags": [
+   "artificial intelligence",
+   "coding"
+  ]
+ },
+ {
+  "title": "UMUD Challenge: Muscle Architecture in Ultrasound Data",
+  "slug": "umud-challenge-muscle-architecture-in-ultrasound-data",
+  "category": "Community",
+  "deadline": "2026-11-14",
+  "teams": 689,
+  "rank": 75,
+  "org": "",
+  "metric": "UMUD_score",
+  "reward": "3,000 Usd",
+  "tags": [
+   "medicine",
+   "beginner",
+   "intermediate",
+   "advanced",
+   "image",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Solar Filament Segmentation Challenge 2026",
+  "slug": "filament-segmentation-2026",
+  "category": "Community",
+  "deadline": "2026-11-16",
+  "teams": 1458,
+  "rank": 28,
+  "org": "Earth-Space AI Research (ESAIR) Lab",
+  "metric": "panoptic_quality",
+  "reward": "3,000 Usd",
+  "tags": [
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Predicting Soil Grain Size Distributions from Images",
+  "slug": "soil-grain-size-from-photos",
+  "category": "Community",
+  "deadline": "2026-11-30",
+  "teams": 1070,
+  "rank": 172,
+  "org": "",
+  "metric": "weighted Earth Mover's Distance (EMD)",
+  "reward": "500 Usd",
+  "tags": [
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Predicting Credit Card Fraud",
+  "slug": "playground-series-s6e11",
+  "category": "Playground",
+  "deadline": "2026-11-30",
+  "teams": 3768,
+  "rank": 1306,
+  "org": "Kaggle",
+  "metric": "Roc Auc Score",
+  "reward": "3 Swag",
+  "tags": [
+   "beginner",
+   "tabular",
+   "roc auc score"
+  ]
+ },
+ {
+  "title": "Google - The Gemma 4 Developer Agent Competition",
+  "slug": "gemma-4-developer-agent",
+  "category": "Featured",
+  "deadline": "2026-12-02",
+  "teams": 7142,
+  "rank": 4362,
+  "org": "Google DeepMind",
+  "metric": "Gemma 4 Developer Agent (149921)",
+  "reward": "75,000 Usd",
+  "tags": [
+   "artificial intelligence",
+   "coding",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Enveda CASMI 2026 - Molecule ID From Mass Spectra",
+  "slug": "enveda-CASMI26-molecule-id-mass-spectra",
+  "category": "Featured",
+  "deadline": "2026-12-14",
+  "teams": 7190,
+  "rank": 844,
+  "org": "Enveda",
+  "metric": "CASMI: Mean Average Precision",
+  "reward": "50,000 Usd",
+  "tags": [
+   "biology",
+   "chemistry",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Predicting Employee Attrition",
+  "slug": "playground-series-s6e12",
+  "category": "Playground",
+  "deadline": "2026-12-31",
+  "teams": 1220,
+  "rank": 291,
+  "org": "Kaggle",
+  "metric": "Roc Auc Score",
+  "reward": "3 Swag",
+  "tags": [
+   "beginner",
+   "tabular",
+   "roc auc score"
+  ]
+ },
+ {
+  "title": "Google - Agent Harness on Physical-Engineering's Last Exam",
+  "slug": "physical-engineerings-last-exam",
+  "category": "Featured",
+  "deadline": "2027-01-05",
+  "teams": 220,
+  "rank": null,
+  "org": "Google",
+  "metric": "",
+  "reward": "400,000 Usd",
+  "tags": [
+   "engineering",
+   "nlp",
+   "model comparison",
+   "agentic"
+  ]
+ },
+ {
+  "title": "NFL Big Data Bowl 2027",
+  "slug": "nfl-big-data-bowl-2027",
+  "category": "Featured",
+  "deadline": "2027-01-06",
+  "teams": 985,
+  "rank": null,
+  "org": "The National Football League",
+  "metric": "",
+  "reward": "100,000 Usd",
+  "tags": [
+   "football",
+   "sports",
+   "data analytics"
+  ]
+ },
+ {
+  "title": "Name That LLM",
+  "slug": "name-that-llm",
+  "category": "Featured",
+  "deadline": "2027-01-14",
+  "teams": 8778,
+  "rank": 1767,
+  "org": "Kaggle",
+  "metric": "Balanced Accuracy Score",
+  "reward": "50,000 Usd",
+  "tags": [
+   "classification",
+   "balanced accuracy score"
+  ]
+ },
+ {
+  "title": "Smart Buildings Competition",
+  "slug": "neurips-2026-smart-buildings",
+  "category": "Community",
+  "deadline": "2027-01-15",
+  "teams": 875,
+  "rank": 301,
+  "org": "University of Washington",
+  "metric": "Mean Absolute Error",
+  "reward": "40,000 Usd",
+  "tags": [
+   "mean absolute error"
+  ]
+ },
+ {
+  "title": "Google Quantum AI - Verifiable Quantum Circuit Compilation",
+  "slug": "google-verifiable-quantum-circuit-compilation",
+  "category": "Featured",
+  "deadline": "2027-01-20",
+  "teams": 4492,
+  "rank": 452,
+  "org": "Google Quantum AI",
+  "metric": "Google Quantum AI Metric",
+  "reward": "150,000 Usd",
+  "tags": [
+   "physics",
+   "computer science",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Santa 2026 - The Elf Calculator",
+  "slug": "santa-2026",
+  "category": "Featured",
+  "deadline": "2027-01-28",
+  "teams": 5174,
+  "rank": 1277,
+  "org": "Kaggle",
+  "metric": "Santa 2026 Metric",
+  "reward": "50,000 Usd",
+  "tags": [
+   "optimization",
+   "holidays and cultural events",
+   "competition metric",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Generalist Gaming Agent",
+  "slug": "generalist-gaming-agent",
+  "category": "Research",
+  "deadline": "2027-03-01",
+  "teams": 2153,
+  "rank": 185,
+  "org": "GARC (Generalist Agent Research Collective)",
+  "metric": "Gaming generalist evaluation ",
+  "reward": "50,000 Usd",
+  "tags": [
+   "games",
+   "agentic",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Squares in Squares",
+  "slug": "squares-in-squares",
+  "category": "Playground",
+  "deadline": "2027-07-18",
+  "teams": 2937,
+  "rank": 375,
+  "org": "Kaggle",
+  "metric": "Squares in Squares",
+  "reward": "50,000 Usd",
+  "tags": [
+   "optimization",
+   "mathematics",
+   "math",
+   "custom metric"
+  ]
+ },
+ {
+  "title": "Titanic - Machine Learning from Disaster",
+  "slug": "titanic",
+  "category": "Getting Started",
+  "deadline": "2030-01-01",
+  "teams": 11221,
+  "rank": null,
+  "org": "Kaggle",
+  "metric": "Categorization Accuracy",
+  "reward": "Knowledge",
+  "tags": [
+   "beginner",
+   "tabular",
+   "binary classification",
+   "categorizationaccuracy"
+  ]
+ },
+ {
+  "title": "House Prices - Advanced Regression Techniques",
+  "slug": "house-prices-advanced-regression-techniques",
+  "category": "Getting Started",
+  "deadline": "2030-01-01",
+  "teams": 4616,
+  "rank": null,
+  "org": "Kaggle",
+  "metric": "Root Mean Squared Logarithmic Error",
+  "reward": "Knowledge",
+  "tags": [
+   "tabular",
+   "regression",
+   "rmsle"
+  ]
+ },
+ {
+  "title": "Housing Prices Competition for Kaggle Learn Users",
+  "slug": "home-data-for-ml-course",
+  "category": "Getting Started",
+  "deadline": "2030-01-01",
+  "teams": 3513,
+  "rank": null,
+  "org": "Kaggle",
+  "metric": "Mean Absolute Error",
+  "reward": "Knowledge",
+  "tags": [
+   "mae"
+  ]
+ },
+ {
+  "title": "Digit Recognizer",
+  "slug": "digit-recognizer",
+  "category": "Getting Started",
+  "deadline": "2030-01-01",
+  "teams": 1565,
+  "rank": null,
+  "org": "Kaggle",
+  "metric": "Categorization Accuracy",
+  "reward": "Knowledge",
+  "tags": [
+   "tabular",
+   "image",
+   "multiclass classification",
+   "categorizationaccuracy"
+  ]
+ },
+ {
+  "title": "Connect X",
+  "slug": "connectx",
+  "category": "Getting Started",
+  "deadline": "2030-01-01",
+  "teams": 369,
+  "rank": null,
+  "org": "Kaggle",
+  "metric": "Connect X",
+  "reward": "Knowledge",
+  "tags": [
+   "simulations",
+   "custom metric"
+  ]
+ }
+]
