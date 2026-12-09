@@ -103,9 +103,6 @@ Depth: ★ = worked in, more stars = deeper/more medal-bearing work.
 - SOTA-solution archaeology: deconstructing prior winners' code/writeups to "solution-level consciousness", then extending under license constraints
 - Team play: team_leader on medal-winning teams; active since Oct 2019
 
-#### Education
-- **5-Day Gen AI Intensive** (Google × Kaggle) — completed incl. capstone, Apr 2025
-
 ### Domain coverage at a glance
 
 ```
