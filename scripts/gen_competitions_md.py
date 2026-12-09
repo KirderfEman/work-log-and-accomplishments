@@ -86,14 +86,14 @@ def main():
     A("")
     A("## Medal & notable finishes (top ~10%)")
     A("")
-    A("| Year | Competition | Category | Domain | Rank | Teams | Top % |")
-    A("|---|---|---|---|---|---|---|")
+    A("| Year | Competition | Domain | Rank | Teams | Top % |")
+    A("|---|---|---|---|---|---|")
     for c in by_pct:
         p = pct(c)
         if p > 10:
             break
         A(f"| {c['deadline'][:4]} | [{c['title']}](https://www.kaggle.com/competitions/{c['slug']}) "
-          f"| {c['category']} | {domain_of(c)} | {c['rank']} | {c['teams']} | {p:.1f}% |")
+          f"| {domain_of(c)} | {c['rank']} | {c['teams']} | {p:.1f}% |")
     A("")
     A("## Full log")
     A("")
@@ -101,8 +101,8 @@ def main():
     for y in years:
         A(f"### {y}")
         A("")
-        A("| Competition | Category | Domain | Teams | Rank | Top % |")
-        A("|---|---|---|---|---|---|")
+        A("| Competition | Domain | Teams | Rank | Top % |")
+        A("|---|---|---|---|---|")
         for c in sorted([c for c in comps if c["deadline"].startswith(y)],
                         key=lambda x: x["deadline"], reverse=True):
             p = pct(c)
@@ -111,7 +111,7 @@ def main():
             teams = str(c["teams"]) if c["teams"] else "—"
             title = c["title"].replace("|", "\\|")
             A(f"| [{title}](https://www.kaggle.com/competitions/{c['slug']}) "
-              f"| {c['category']} | {domain_of(c)} | {teams} | {rank} | {pcts} |")
+              f"| {domain_of(c)} | {teams} | {rank} | {pcts} |")
         A("")
     open("docs/competitions.md", "w", encoding="utf-8").write("\n".join(lines))
     print("wrote docs/competitions.md,", len(lines), "lines")
