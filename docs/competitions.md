@@ -1,8 +1,6 @@
 # Kaggle Competition Log — kirderf
 
-Complete record of competitions entered on Kaggle by [kirderf](https://www.kaggle.com/kirderf), extracted via the Kaggle API on 2026-12-09.
-
-## Summary
+Medal and notable finishes from competitions entered on Kaggle by [kirderf](https://www.kaggle.com/kirderf), extracted via the Kaggle API on 2026-12-09. The complete 358-entry record is in [`data/kaggle-competitions.json`](../data/kaggle-competitions.json).
 
 ## Medal & notable finishes (top ~10%)
 

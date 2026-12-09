@@ -93,7 +93,7 @@ learning is applied to.
 
 | File | Contents |
 |---|---|
-| [docs/competitions.md](docs/competitions.md) | Full competition log — all 358 entries with ranks, team counts, percentiles |
+| [docs/competitions.md](docs/competitions.md) | Medal & notable finishes table — every top-10% result with rank, teams, percentile |
 | [docs/solutions-and-writeups.md](docs/solutions-and-writeups.md) | Medal solutions & writeups with technique summaries |
 | [docs/skills-and-domains.md](docs/skills-and-domains.md) | Skills matrix + AI-domain × challenge-domain map |
 | [docs/notebooks-datasets-benchmarks.md](docs/notebooks-datasets-benchmarks.md) | Notebooks, datasets, models, authored benchmarks, community record |
