@@ -8,6 +8,8 @@ competition results, solution writeups, published code, models and LLM
 benchmarks — seven years of practice across almost every problem type machine
 learning is applied to.
 
+**Read next → [Skills & domain map](docs/skills-and-domains.md) · [Competition solutions & writeups](docs/solutions-and-writeups.md)**
+
 ---
 
 ## At a glance
@@ -15,14 +17,12 @@ learning is applied to.
 | | |
 |---|---|
 | **Tier** | **Grandmaster** (Discussions track — legacy, peak rank **#30**; first Swedish Kaggle Grandmaster) |
-| **Competitions** | **Expert** — rank **#106 / 229,046**, career peak **#20** ("Contender" award: top-100 worldwide) |
-| **Notebooks** | **Expert** — rank #531 (peak #338); 3 gold / 2 silver / 12 bronze |
-| **Medals** | Competitions: 23 🥈 · 48 🥉 — plus 1st & two 4th-place Playground finishes |
+| **Competitions** | rank **#106 / 229,046**, career peak **#20** ("Contender" award: top-100 worldwide) |
+| **Medals** | Competitions: 23 🥈 · 48 🥉 · Notebooks: 3 🥇 · 2 🥈 · 12 🥉 — plus 1st & two 4th-place Playground finishes |
 | **Entries** | ~270 scored competitions; 358 total entries listed |
 | **Writeups** | 32 published solution writeups |
 | **Community** | 1,385 discussion posts · 455 followers · 78 notebooks · 128 datasets |
 | **Benchmarks** | 3 public Kaggle Benchmarks (CogFlex, RSNA-Knee ×2) + 19 authored tasks |
-| **Streaks** | Mega Submission Streak — 100 consecutive competition days (≈300 users ever) |
 | **Since** | October 2019 — active daily |
 
 ---
@@ -67,25 +67,25 @@ learning is applied to.
 
 | Year | Competition | Result | Domain |
 |---|---|---|---|
-| 2026 | AI Agent Security — Multi-Step Tool Attacks | 🥈 122 / 4,186 | Agentic AI security |
-| 2026 | BirdCLEF+ | 🥈 129 / 4,094 | Audio / bioacoustics |
-| 2024 | Image Matching Challenge (Hexathlon) | 🥈 16 / 929 | 3D vision |
-| 2023 | RSNA Breast Cancer Detection | 🥈 31 / 1,687 | Medical imaging |
-| 2023 | BirdCLEF 2023 | 🥈 37 / 1,189 | Audio |
-| 2022 | DFL Bundesliga Data Shootout | 🥈 15 / 530 | Sports video |
-| 2022 | Image Matching Challenge | 🥈 21 / 642 | 3D vision |
-| 2022 | G-Research Crypto Forecasting | 🥈 37 / 1,946 | Finance / TS |
-| 2021 | Shopee Price Match | 🥈 70 / 2,426 | Multimodal matching |
-| 2021 | PetFinder Pawpularity | 🥈 54 / 3,537 | Image regression |
-| 2021 | Cassava Leaf Disease | 🥈 78 / 3,900 | Image classification |
-| 2021 | Lux AI | 🥈 43 / 1,178 | Multi-agent RL |
-| 2021 | March ML Mania (NCAAM) | 🥈 14 / 707 | Sports forecasting |
-| 2020 | Google Research Football | 🥈 18 / 1,138 | RL simulation |
-| 2020 | Google Landmark Recognition | 🥈 31 / 736 | Metric learning / retrieval |
-| 2024 | Playground S4E2 — Obesity Risk | **4 / 3,587** | Tabular |
-| 2023 | Playground S3E1 — CA Housing | **1 / 689** 🏆 | Tabular |
-| 2023 | Playground S3E26 — Cirrhosis | **4 / 1,661** | Tabular / AutoML |
-| 2025 | Playground S5E11 — Loan Payback | 19 / 3,724 | Tabular |
+| 2026 | AI Agent Security — Multi-Step Tool Attacks | 🥈 top 2.9% | Agentic AI security |
+| 2026 | BirdCLEF+ | 🥈 top 3.2% | Audio / bioacoustics |
+| 2024 | Image Matching Challenge (Hexathlon) | 🥈 top 1.7% | 3D vision |
+| 2023 | RSNA Breast Cancer Detection | 🥈 top 1.8% | Medical imaging |
+| 2023 | BirdCLEF 2023 | 🥈 top 3.1% | Audio |
+| 2022 | DFL Bundesliga Data Shootout | 🥈 top 2.8% | Sports video |
+| 2022 | Image Matching Challenge | 🥈 top 3.3% | 3D vision |
+| 2022 | G-Research Crypto Forecasting | 🥈 top 1.9% | Finance / TS |
+| 2021 | Shopee Price Match | 🥈 top 2.9% | Multimodal matching |
+| 2021 | PetFinder Pawpularity | 🥈 top 1.5% | Image regression |
+| 2021 | Cassava Leaf Disease | 🥈 top 2.0% | Image classification |
+| 2021 | Lux AI | 🥈 top 3.7% | Multi-agent RL |
+| 2021 | March ML Mania (NCAAM) | 🥈 top 2.0% | Sports forecasting |
+| 2020 | Google Research Football | 🥈 top 1.6% | RL simulation |
+| 2020 | Google Landmark Recognition | 🥈 top 4.2% | Metric learning / retrieval |
+| 2024 | Playground S4E2 — Obesity Risk | **4th** (top 0.1%) | Tabular |
+| 2023 | Playground S3E1 — CA Housing | **1st** 🏆 (top 0.1%) | Tabular |
+| 2023 | Playground S3E26 — Cirrhosis | **4th** (top 0.2%) | Tabular / AutoML |
+| 2025 | Playground S5E11 — Loan Payback | 19th (top 0.5%) | Tabular |
 
 ---
 
