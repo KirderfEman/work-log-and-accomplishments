@@ -19,7 +19,6 @@ learning is applied to.
 | **Tier** | **Grandmaster** (Discussions track — legacy, peak rank **#30**; first Swedish Kaggle Grandmaster) |
 | **Competitions** | rank **#106 / 229,046**, career peak **#20** ("Contender" award: top-100 worldwide) |
 | **Medals** | Competitions: 23 🥈 · 48 🥉 · Notebooks: 3 🥇 · 2 🥈 · 12 🥉 — plus 1st & two 4th-place Playground finishes |
-| **Entries** | ~270 scored competitions; 358 total entries listed |
 | **Writeups** | 32 published solution writeups |
 | **Community** | 1,385 discussion posts · 455 followers · 78 notebooks · 128 datasets |
 | **Benchmarks** | 3 public Kaggle Benchmarks (CogFlex, RSNA-Knee ×2) + 19 authored tasks |
